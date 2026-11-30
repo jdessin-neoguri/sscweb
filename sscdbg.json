@@ -1469,7 +1469,7 @@
       {"title": "대충 오래된 민요 녹음본.", "url": "https://www.youtube.com/watch?v=YO6vU4ewasc"},
       {"title": "가장 유명한 YANGYINYUE(羊音乐) 리믹스 버전", "url": "https://www.youtube.com/watch?v=eIQqtWOA12c"}
     ],
-    "image": "covers/山对山来崖对崖-弥渡山歌-미두산가.jpg"
+    "image": "covers/미두산가.jpg"
   },
   {
     "id": "empire-state-of-mind-jay-z",
@@ -2454,7 +2454,7 @@
     "youtube": [
       {"title": "가사", "url": "https://www.youtube.com/watch?v=nng_xxMXzZE"}
     ],
-    "image": "covers/免我蹉跎苦-면아차타고-isabelle-huang-黄龄.jpg"
+    "image": "covers/면아차타고-isabelle-huang.jpg"
   },
   {
     "id": "rasputin-boney-m",
@@ -2970,7 +2970,7 @@
   },
   {
     "id": "vmeste-veselo-shagat-vladimir-shainsky",
-    "title": "Вместе весело шагать",
+    "title": "Вместе весело шагать (Vmeste veselo shagat')",
     "year": "1978",
     "artist": [],
     "songwriters": ["Vladimir Shainsky", "Mikhail Matusovsky"],
@@ -3235,7 +3235,7 @@
       {"title": "The Irish Descendants", "url": "https://www.youtube.com/watch?v=FCnGD6xv5ik"},
       {"title": "Derek Warfield (개인적으로 좋아하는 버전)", "url": "https://www.youtube.com/watch?v=nmxueMo9qMU"}
     ],
-    "image": "covers/come-out-ye-black-and-tans.jpg"
+    "image": "covers/ireland.jpg"
   },
   {
     "id": "first-delphic-hymn-to-apollo-athenaeus",
@@ -3408,7 +3408,7 @@
     "youtube": [
       {"title": "음원", "url": "https://www.youtube.com/watch?v=abkHMHfvXiM"}
     ],
-    "image": "covers/لايف-ستايل-سامري-lifestyle-samry-majed-al-esa-ماجد-العيسى.jpg"
+    "image": "covers/lifestyle-samry-majed-al-esa.jpg"
   },
   {
     "id": "w-moim-ogrodecku",
@@ -3578,7 +3578,7 @@
     "youtube": [
       {"title": "MV", "url": "https://www.youtube.com/watch?v=7HgJIAUtICU"}
     ],
-    "image": "covers/踊り子-무희-vaundy.jpg"
+    "image": "covers/무희-vaundy.jpg"
   },
   {
     "id": "otsukaresummer-halcali",
@@ -3915,12 +3915,12 @@
     "songwriters": ["Vladimir Nazor", "Oskar Danon"],
     "language": ["세르보크로아트어"],
     "countries": ["HR", "BA"],
-    "tags": ["전쟁", "2차대전", "선전가요"],
+    "tags": ["전쟁", "2차대전", "선전가요", "유고슬라비아"],
     "memo": "유고슬라비아 파르티잔 지도자 티토를 찬양하는 2차대전 시기 곡.",
     "youtube": [
       {"title": "가사 (영어 자막)", "url": "https://www.youtube.com/watch?v=G4nqsKeJJ-A"}
     ],
-    "image": "covers/tito.jpg"
+    "image": "covers/yugoslavia.jpg"
   },
   {
     "id": "instant-crush-daft-punk",
@@ -4026,7 +4026,7 @@
     "youtube": [
       {"title": "음원", "url": "https://www.youtube.com/watch?v=tFkgMiQBpoI"}
     ],
-    "image": "covers/大展鴻圖.jpg"
+    "image": "covers/대전홍도.jpg"
   },
   {
     "id": "santa-lucia",
@@ -4835,7 +4835,7 @@
     "youtube": [
       {"title": "MV", "url": "https://www.youtube.com/watch?v=9qRCARM_LfE"}
     ],
-    "image": "covers/愛を伝えたいだとか-사랑을-전하고-싶다든가-aimyon-あいみょん.jpg"
+    "image": "covers/사랑을-전하고-싶다든가-aimyon.jpg"
   },
   {
     "id": "god-knows-aya-hirano",
@@ -7073,7 +7073,7 @@
     "id": "rain-ryuichi-sakamoto",
     "title": "Rain",
     "year": "1987",
-    "artist": ["Ryuichi Sakamoto"],
+    "artist": [],
     "songwriters": ["Ryuichi Sakamoto"],
     "language": [],
     "countries": ["JP"],
@@ -8589,7 +8589,7 @@
       {"title": "음원", "url": "https://www.youtube.com/watch?v=4v5-532xqY8"},
       {"title": "좀더 유명한, 목을 긁는 버전", "url": "https://www.youtube.com/watch?v=NQLvnin2bxs"}
     ],
-    "image": "covers/今生缘.jpg"
+    "image": "covers/금생연.jpg"
   },
   {
     "id": "sakayume-king-gnu",
@@ -9210,7 +9210,7 @@
     "songwriters": ["横田真人"],
     "language": [],
     "countries": ["JP"],
-    "tags": ["게임음악","클래식","현대음악","마리오"],
+    "tags": ["게임음악","클래식","현대음악","닌텐도"],
     "memo": "게임 <슈퍼 마리오 갤럭시> 삽입곡, 마리오 최고의 곡 중 하나.",
     "youtube": [
       {"title": "음악", "url": "https://youtu.be/1bvDHAUv2ak?si=6a-RdH-6E_QZad1Z"}
@@ -11111,7 +11111,7 @@
     "songwriters": ["久保直人","Rob Tunstall","鈴木伸嘉"],
     "language": ["영어","일본어"],
     "countries": ["JP","US"],
-    "tags": ["마리오","게임음악","스윙","재즈"],
+    "tags": ["닌텐도","게임음악","스윙","재즈"],
     "memo": "게임 <슈퍼 마리오 오디세이> 중 폴린의 노래. 영어 및 일본어 버전으로 발표되었다.",
     "youtube": [
       {"title": "영어 버전 (케이트 히긴스)", "url": "https://youtu.be/e9r5hx47kxM?si=rTkDtzCJjLyFQN-I"},
@@ -11178,5 +11178,188 @@
       {"title": "가사 (영어 번역)", "url": "https://www.youtube.com/watch?v=vTrr34licGQ"}
     ],
     "image": "covers/pan-arab.jpg"
+  },
+  {
+    "id": "the-hampsterdance-song",
+    "title": "The Hampsterdance Song",
+    "year": "2000",
+    "artist": ["Hampton the Hampster"],
+    "songwriters": ["Roger Miller","Rob DeBoer","Anthony Grace","Paul Grace"],
+    "language": [],
+    "countries": ["CA"],
+    "tags": ["밈","댄스"],
+    "memo": "애완용 햄스터를 위해 만들어진 인터넷 초기 노래.",
+    "youtube": [
+      {"title": "MV(?)", "url": "https://www.youtube.com/watch?v=p3G5IXn0K7A"}
+    ],
+    "image": "covers/hampsterdance.jpg"
+  },
+  {
+    "id": "12-days-of-christmas",
+    "title": "The Tweleve Days of Christmas",
+    "year": "18c?",
+    "artist": [],
+    "songwriters": ["Traditional","Frederic Austin"],
+    "language": ["영어"],
+    "countries": ["GB"],
+    "tags": ["크리스마스"],
+    "memo": "가사가 누적되는 크리스마스 노래.",
+    "youtube": [
+      {"title": "Christmas Songs and Carols", "url": "https://www.youtube.com/watch?v=oyEyMjdD2uk"},
+      {"title": "Bing Crosby, The Andrews Sisters", "url": "https://www.youtube.com/watch?v=9QPQI5QUs74"},
+      {"title": "Pentatonix 버전", "url": "https://www.youtube.com/watch?v=1UHmQANFtNs"}
+    ],
+    "image": "covers/12-days-xmas.jpg"
+  },
+  {
+    "id": "when-johnny-comes-marching-home",
+    "title": "When Johnny Comes Marching Home",
+    "year": "1863",
+    "artist": [],
+    "songwriters": ["Patrick Gilmore","Traditional"],
+    "language": ["영어"],
+    "countries": ["US"],
+    "tags": ["군가","전쟁","남북전쟁"],
+    "memo": "조니가 집으로 행군할 때, 만세! 'Johnny I Hardly Knew Ye'와 같은 멜로디이며, 원조 논쟁이 있는 듯하다.",
+    "youtube": [
+      {"title": "Mitch Miller", "url": "https://www.youtube.com/watch?v=WtEqgG2EdTs"},
+      {"title": "Dolly Parton", "url": "https://www.youtube.com/watch?v=cs6iMjv2MXg"}
+    ],
+    "image": "covers/america.jpg"
+  },
+  {
+    "id": "johnny-i-hardly-knew-ye",
+    "title": "Johnny I Hardly Knew Ye",
+    "year": "19c",
+    "artist": [],
+    "songwriters": ["Traditional","Joseph B. Geoghegan"],
+    "language": ["영어"],
+    "countries": ["IE"],
+    "tags": ["전쟁","포크"],
+    "memo": "영국군에 징집되어 타지에서 심하게 다치고 돌아온 아일랜드인에 관한 노래. 'When Johnny Comes Marching Home'와 같은 멜로디이며, 원조 논쟁이 있는 듯하다.",
+    "youtube": [
+      {"title": "The Irish Rovers", "url": "https://www.youtube.com/watch?v=OkpiwHo0Po0"}
+    ],
+    "image": "covers/ireland.jpg"
+  },
+  {
+    "id": "goodbye-maria",
+    "title": "Goodbye Maria (I'm Off to Korea)",
+    "year": "1950",
+    "artist": [],
+    "songwriters": ["Joe Simpson"],
+    "language": ["영어"],
+    "countries": ["CA"],
+    "tags": ["전쟁","한국전쟁","이별"],
+    "memo": "한국으로 떠나는 미군의 노래. 원곡은 2차대전 곡 'Goodbye Mama (I'm Off to Yokohama)'",
+    "youtube": [
+      {"title": "음악", "url": "https://www.youtube.com/watch?v=USdl9P35mYI"}
+    ],
+    "image": "covers/america.jpg"
+  },
+  {
+    "id": "puzzles-layton",
+    "title": "Puzzles",
+    "year": "2007",
+    "artist": [],
+    "songwriters": ["Tomohito Nishiura (西浦智仁)"],
+    "language": [],
+    "countries": ["JP"],
+    "tags": ["게임음악","닌텐도"],
+    "memo": "게임 <레이튼 교수와 이상한 마을> 수수께끼 BGM.",
+    "youtube": [
+      {"title": "음원", "url": "https://youtu.be/MRmLoq0aFcQ?si=hzgV_O6OYf8jxbnH"}
+    ],
+    "image": "covers/layton-village.jpg"
+  },
+  {
+    "id": "st-mystere-layton",
+    "title": "St. Mystere",
+    "year": "2007",
+    "artist": [],
+    "songwriters": ["Tomohito Nishiura (西浦智仁)"],
+    "language": [],
+    "countries": ["JP"],
+    "tags": ["게임음악","닌텐도"],
+    "memo": "게임 <레이튼 교수와 이상한 마을> OST.",
+    "youtube": [
+      {"title": "음원", "url": "https://youtu.be/AiwP7QT1_b8?si=AHrQassV7oC9Uw_q"}
+    ],
+    "image": "covers/layton-village.jpg"
+  },
+  {
+    "id": "gourmet-race-kirby",
+    "title": "激突！グルメレース (대결! 음식 레이스)",
+    "year": "1996",
+    "artist": [],
+    "songwriters": ["Jun Ishikawa (石川淳)"],
+    "language": [],
+    "countries": ["JP"],
+    "tags": ["게임음악","닌텐도"],
+    "memo": "게임 <별의 커비 슈퍼 디럭스> OST.",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=Se1uh3PS78Y"}
+    ],
+    "image": "covers/kirby-super-star.jpg"
+  },
+  {
+    "id": "gasolina-daddy-yankee",
+    "title": "Gasolina",
+    "year": "2004",
+    "artist": ["Daddy Yankee"],
+    "songwriters": ["Daddy Yankee","Eddie Dee"],
+    "language": ["스페인어"],
+    "countries": ["PR"],
+    "tags": ["레게톤","라틴"],
+    "memo": "'가솔린', 대디 양키의 히트곡.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=CCF1_jI8Prk"}
+    ],
+    "image": "covers/gasolina.jpg"
+  },
+  {
+    "id": "dat-stick-rich-brian",
+    "title": "Dat $tick",
+    "year": "2016",
+    "artist": ["Rich Brian"],
+    "songwriters": ["Brian Imanuel","Ananta Giovanni Pranaya"],
+    "language": ["영어"],
+    "countries": ["ID"],
+    "tags": ["힙합","트랩"],
+    "memo": "Rich Brian(발매 당시 Rich Chigga)의 대표곡.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=rzc3_b_KnHc"}
+    ],
+    "image": "covers/dat-stick.jpg"
+  },
+  {
+    "id": "khong-sao-ca-7dnight",
+    "title": "KHÔNG SAO CẢ",
+    "year": "2024",
+    "artist": ["7dnight"],
+    "songwriters": ["Ngô Tuấn Đạt"],
+    "language": ["베트남어","한국어"],
+    "countries": ["VN"],
+    "tags": ["힙합","밈"],
+    "memo": "괜찮아 딩딩딩딩딩",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=zUzyX34I7FM"}
+    ],
+    "image": "covers/rapviet.jpg"
+  },
+  {
+    "id": "love-trap-alan-tam",
+    "title": "愛情陷阱 (애정함정)",
+    "year": "1985",
+    "artist": ["Alan Tam (譚詠麟)"],
+    "songwriters": ["芹澤廣明","潘源良"],
+    "language": ["광동어"],
+    "countries": ["HK"],
+    "tags": ["칸토팝","댄스팝"],
+    "memo": "'Love Trap', 담영린의 대표곡 중 하나.",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=4pekqgfJU0s"}
+    ],
+    "image": "covers/love-trap-alan-tam.jpg"
   }
 ]
