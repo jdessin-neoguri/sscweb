@@ -2128,3 +2128,171 @@ button.tag:focus-visible,
         margin-left: 3px;
     }
 }
+
+/* ========================================
+   버블 뷰 (비슷한 곡끼리 모임)
+======================================== */
+
+#bubble-container {
+    position: relative;
+
+    background: var(--surface);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+#bubble-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    touch-action: none;
+    cursor: grab;
+}
+
+#bubble-svg:active {
+    cursor: grabbing;
+}
+
+.bubble-link {
+    stroke: var(--line-strong);
+    stroke-width: 1;
+    stroke-opacity: 0.55;
+    vector-effect: non-scaling-stroke;
+}
+
+.bubble-dot {
+    stroke: var(--surface);
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+    cursor: pointer;
+    transition: opacity 0.15s;
+}
+
+.bubble-dot:focus-visible {
+    outline: none;
+    stroke: var(--ink);
+    stroke-width: 3;
+}
+
+.bubble-g0 { fill: color-mix(in srgb, var(--muted) 55%, var(--surface)); background: color-mix(in srgb, var(--muted) 55%, var(--surface)); }
+.bubble-g1 { fill: var(--c1); background: var(--c1); }
+.bubble-g2 { fill: var(--c2); background: var(--c2); }
+.bubble-g3 { fill: var(--c3); background: var(--c3); }
+.bubble-g4 { fill: var(--c4); background: var(--c4); }
+.bubble-g5 { fill: var(--c5); background: var(--c5); }
+
+/* 곡을 하나 골랐을 때: 나머지는 흐리게, 연결된 곡은 또렷하게 */
+#bubble-svg.has-selection .bubble-dot { opacity: 0.25; }
+#bubble-svg.has-selection .bubble-dot.is-neighbor { opacity: 1; }
+#bubble-svg.has-selection .bubble-dot.is-selected {
+    opacity: 1;
+    stroke: var(--ink);
+    stroke-width: 3;
+}
+
+.bubble-buttons {
+    position: absolute;
+    z-index: 10;
+    top: var(--space-3);
+    right: var(--space-3);
+    display: flex;
+    gap: var(--space-2);
+}
+
+.bubble-buttons button {
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink);
+    padding: var(--space-2) var(--space-3);
+    border-radius: 10px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.bubble-buttons button:hover {
+    background: var(--hover);
+}
+
+#bubble-preview {
+    position: absolute;
+    z-index: 10;
+    left: var(--space-3);
+    top: var(--space-3);
+
+    width: min(300px, calc(100% - var(--space-6)));
+    padding: var(--space-4);
+
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: 14px;
+}
+
+#bubble-preview h3 {
+    margin: 0 var(--space-5) var(--space-1) 0;
+    font-size: 1rem;
+    line-height: 1.3;
+}
+
+#bubble-preview p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+#bubble-preview .bubble-preview-artist {
+    color: var(--ink);
+    margin-bottom: var(--space-1);
+}
+
+.bubble-preview-close {
+    position: absolute;
+    top: var(--space-2);
+    right: var(--space-2);
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: var(--space-1) var(--space-2);
+}
+
+.bubble-preview-open {
+    margin-top: var(--space-3);
+    border: none;
+    background: var(--accent);
+    color: var(--on-accent);
+    padding: var(--space-2) var(--space-4);
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#bubble-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+    margin-top: var(--space-3);
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.bubble-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.bubble-legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.bubble-help {
+    margin: var(--space-2) 0 var(--space-6);
+    font-size: 0.8rem;
+    color: var(--muted);
+}

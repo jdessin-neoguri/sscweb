@@ -14,7 +14,7 @@ let aliasToArtist = new Map(); // 정규화한 이름 -> 아티스트 색인 key
 // 간략 카드 목록에서 곡 상세로 들어갔을 때 돌아갈 곳: { type: "country" | "tag" | "artist" | "list" | "likes" | "playlist", value?, scrollY? } | null
 let compactListReturnTo = null;
 
-// "home"(홈, 기본: 사이트 제목을 누르면 나옴) / "list"(목록) / "map"(지도) / "tags"(태그) / "artists"(사람) / "playlists"(테마) / "likes"(좋아요)
+// "home"(홈, 기본: 사이트 제목을 누르면 나옴) / "list"(목록) / "map"(지도) / "bubble"(버블) / "tags"(태그) / "artists"(사람) / "playlists"(테마) / "likes"(좋아요)
 let viewMode = "home";
 const songList = document.getElementById("song-list");
 const tagSearch = document.getElementById("tag-search");
@@ -26,6 +26,7 @@ const listSort = document.getElementById("list-sort");
 const listGroup = document.getElementById("list-group");
 const mapView = document.getElementById("map-view");
 const tagsView = document.getElementById("tags-view");
+const bubbleViewEl = document.getElementById("bubble-view");
 const tagsList = document.getElementById("tags-list");
 const artistsView = document.getElementById("artists-view");
 const artistsList = document.getElementById("artists-list");
@@ -65,6 +66,7 @@ function showBrowseUI() {
   listView.style.display = viewMode === "list" ? "block" : "none";
   mapView.style.display = viewMode === "map" ? "block" : "none";
   tagsView.style.display = viewMode === "tags" ? "block" : "none";
+  bubbleViewEl.style.display = viewMode === "bubble" ? "block" : "none";
   artistsView.style.display = viewMode === "artists" ? "block" : "none";
   playlistsView.style.display = viewMode === "playlists" ? "block" : "none";
   likesView.style.display = viewMode === "likes" ? "block" : "none";
@@ -76,6 +78,7 @@ function showSongsUI() {
   listView.style.display = "none";
   mapView.style.display = "none";
   tagsView.style.display = "none";
+  bubbleViewEl.style.display = "none";
   artistsView.style.display = "none";
   playlistsView.style.display = "none";
   likesView.style.display = "none";
@@ -121,6 +124,8 @@ function renderBrowseView() {
     renderSongListView();
   } else if (viewMode === "tags") {
     renderTagsList();
+  } else if (viewMode === "bubble") {
+    renderBubbleView();
   } else if (viewMode === "artists") {
     renderArtistsList();
   } else if (viewMode === "playlists") {
@@ -286,7 +291,7 @@ function restoreStateFromURL() {
   const keyword = params.get("q");
   const playlistParam = params.get("playlist");
 
-  const validModes = ["list", "map", "tags", "artists", "playlists", "likes", "home"];
+  const validModes = ["list", "map", "bubble", "tags", "artists", "playlists", "likes", "home"];
   // 예전 주소: ?view=countries, ?view=timeline은 목록으로, ?view=about은 홈으로
   viewMode = validModes.includes(view)
     ? view

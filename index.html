@@ -72,6 +72,15 @@
       <button
         type="button"
         class="view-tab"
+        data-mode="bubble"
+        role="tab"
+        aria-selected="false"
+      >
+        버블
+      </button>
+      <button
+        type="button"
+        class="view-tab"
         data-mode="tags"
         role="tab"
         aria-selected="false"
@@ -196,6 +205,20 @@
 
   </div>
 
+  <!-- 버블: 비슷한 곡끼리 모여 있는 곡 지도 -->
+  <div id="bubble-view" style="display: none;">
+    <div id="bubble-container">
+      <svg id="bubble-svg" viewBox="0 0 1000 640" role="group" aria-label="비슷한 곡끼리 가까이 모여 있는 버블 그래프. 버블을 한 번 누르면 미리보기가, 한 번 더 누르면 곡 상세가 열립니다."></svg>
+      <div class="bubble-buttons">
+        <button type="button" id="bubble-reset-layout" title="버블 위치를 다시 계산해서 정리해요">재배치</button>
+        <button type="button" id="bubble-reset-zoom" title="확대/축소를 원래대로">확대 원래대로</button>
+      </div>
+      <div id="bubble-preview" class="hidden"></div>
+    </div>
+    <div id="bubble-legend" aria-label="색 범례: 곡의 첫 번째 언어"></div>
+    <p class="bubble-help">태그·언어·국가(거리)·아티스트가 비슷한 곡끼리 가깝게 놓입니다. 색은 곡의 첫 번째 언어입니다. 마우스 휠/드래그로 확대·이동할 수 있어요.</p>
+  </div>
+
   <!-- 태그 (많이 쓰인 순으로 정렬) -->
   <div id="tags-view" style="display: none;">
 
@@ -318,5 +341,6 @@
   <script src="album-art.js"></script>
   <script src="script.js"></script>
   <script src="map.js"></script>
+  <script src="bubble.js"></script>
 </body>
 </html>
