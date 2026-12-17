@@ -1668,7 +1668,7 @@
     "songwriters": ["Matthieu Chedid"],
     "language": ["프랑스어"],
     "countries": ["FR"],
-    "tags": ["영화음악", "애니메이션", "팝", "팝록", "샹송"],
+    "tags": ["영화음악", "애니메이션", "팝록", "샹송"],
     "memo": "애니메이션 영화 <파리의 유령(Un monstre à Paris)> 삽입곡. '센 강'",
     "youtube": [
       {"title": "MV(영화)", "url": "https://www.youtube.com/watch?v=9Z-NbQvhzKM"}
@@ -7121,7 +7121,7 @@
     "artist": ["Dua Lipa", "DaBaby"],
     "songwriters": ["Dua Lipa", "Clarence Coffee Jr.", "Sarah Hudson", "Stephen Kozmeniuk", "DaBaby"],
     "language": ["영어"],
-    "countries": ["GB", "US"],
+    "countries": ["GB", "AL", "XK", "US"],
     "tags": ["팝", "디스코", "펑크"],
     "memo": "두아리파의 대표곡 중 하나. 떠다니는 기분.",
     "youtube": [
@@ -10288,7 +10288,7 @@
     "artist": ["Dua Lipa"],
     "songwriters": ["Kevin Parker","Danny L Harle","Nicholas Gale","Martina Sorbara","Shaun Frank","Yaakov Gruzman","Steve Mastroianni","Dua Lipa","Caroline Ailin","Tobias Jesso Jr."],
     "language": ["영어"],
-    "countries": ["GB"],
+    "countries": ["GB", "AL", "XK"],
     "tags": ["디스코","팝"],
     "memo": "미숙한 상대방에게, 훈련 시간은 끝났으니까.",
     "youtube": [
@@ -11358,8 +11358,458 @@
     "tags": ["칸토팝","댄스팝"],
     "memo": "'Love Trap', 담영린의 대표곡 중 하나.",
     "youtube": [
-      {"title": "음원", "url": "https://www.youtube.com/watch?v=4pekqgfJU0s"}
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=4pekqgfJU0s"},
+      {"title": "1994 Live", "url": "https://www.youtube.com/watch?v=DXo7zqbeY9Y"}
     ],
     "image": "covers/love-trap-alan-tam.jpg"
+  },
+  {
+    "id": "naege-nameun-sarang",
+    "title": "내게 남은 사랑을 드릴께요",
+    "year": "1988",
+    "artist": ["장혜리"],
+    "songwriters": ["함경문","하광훈"],
+    "language": ["한국어"],
+    "countries": ["KR"],
+    "tags": ["발라드","이별"],
+    "memo": "기억하지는 않아도 지워지지가 않아요",
+    "youtube": [
+      {"title": "영상", "url": "https://www.youtube.com/watch?v=KseqCLynFUM"}
+    ],
+    "image": "covers/장혜리.jpg"
+  },
+  {
+    "id": "le-pere-la-victoire",
+    "title": "Le Père la Victoire",
+    "year": "1888",
+    "artist": [],
+    "songwriters": ["Léon Garnier","Lucien Delormel","Louis Ganne"],
+    "language": ["프랑스어"],
+    "countries": ["FR"],
+    "tags": ["행진곡","군가","샹송","전쟁"],
+    "memo": "'승리의 아버지'. 보불전쟁 패배에 대한 복수를 다짐하는 노병의 노래",
+    "youtube": [
+      {"title": "가사 (영어 번역)", "url": "https://www.youtube.com/watch?v=lBlLHS4mNMc"}
+    ],
+    "image": "covers/france.jpg"
+  },
+  {
+    "id": "himno-de-riego",
+    "title": "Himno de Riego",
+    "year": "1820",
+    "artist": [],
+    "songwriters": ["José Melchor Gomis","Evaristo Fernández de San Miguel"],
+    "language": ["스페인어"],
+    "countries": ["ES"],
+    "tags": ["국가","공화주의"],
+    "memo": "스페인 제1공화국의 국가. 2공화국 때 널리 쓰인 라파엘 델 리에고를 기리는 곡",
+    "youtube": [
+      {"title": "가사 (영어 번역)", "url": "https://www.youtube.com/watch?v=s-Xemd4X97E"}
+    ],
+    "image": "covers/spanish_republic.jpg"
+  },
+  {
+    "id": "partizanskym chodnikom",
+    "title": "Partizánskym chodníkom",
+    "year": "1940s?",
+    "artist": [],
+    "songwriters": ["?"],
+    "language": ["슬로바키아어"],
+    "countries": ["SK"],
+    "tags": ["군가","2차대전"],
+    "memo": "'파르티잔의 길을 따라', 체코슬로바키아 파르티잔의 노래.",
+    "youtube": [
+      {"title": "가사 (영어 번역)", "url": "https://www.youtube.com/watch?v=o98d_GouBPQ"}
+    ],
+    "image": "covers/czech.jpg"
+  },
+  {
+    "id": "american-pie",
+    "title": "American Pie",
+    "year": "1971",
+    "artist": ["Don McLean"],
+    "songwriters": ["Don McLean"],
+    "language": ["영어"],
+    "countries": ["US"],
+    "tags": ["포크록"],
+    "memo": "A long long time ago...",
+    "youtube": [
+      {"title": "Lyric Video", "url": "https://www.youtube.com/watch?v=PRpiBpDy7MQ"}
+    ],
+    "image": "covers/american-pie.jpg"
+  },
+  {
+    "id": "tipperary",
+    "title": "It's a Long Way to Tipperary",
+    "year": "1912",
+    "artist": [],
+    "songwriters": ["Jack Judge","Harry Williams"],
+    "language": ["영어"],
+    "countries": ["GB"],
+    "tags": ["뮤직홀","1차대전","군가"],
+    "memo": "아일랜드 Tipperary에서 온 청년의 런던 상경 이야기, 1차대전기 영국군 사이에서 자주 불리던 곡.",
+    "youtube": [
+      {"title": "Robert Mandell(?)", "url": "https://www.youtube.com/watch?v=FsynSgeo_Uo"}
+    ],
+    "image": "covers/britain.jpg"
+  },
+  {
+    "id": "oxar-vid-ana",
+    "title": "Öxar við ána",
+    "year": "1885",
+    "artist": [],
+    "songwriters": ["Helgi Helgason","Steingrímur Thorsteinsson"],
+    "language": ["아이슬란드어"],
+    "countries": ["IS"],
+    "tags": ["민요","클래식","낭만주의"],
+    "memo": "씽벨리르에 관한 민요풍 합창곡.",
+    "youtube": [
+      {"title": "가사 (영어 번역)", "url": "https://youtu.be/f9gS3Xq4OD4?si=1bXhSQcu0gRCqxYo"},
+      {"title": "Brassband Reykjavíkur", "url": "https://www.youtube.com/watch?v=v_FtOr3w1Ak"}
+    ],
+    "image": "covers/oxararfoss.jpg"
+  },
+  {
+    "id": "el-condor-pasa",
+    "title": "El Cóndor Pasa",
+    "year": "1913",
+    "artist": [],
+    "songwriters": ["Daniel Alomía Robles","Traditional"],
+    "language": [],
+    "countries": ["PE"],
+    "tags": ["사르수엘라","남미원주민"],
+    "memo": "페루를 대표하는 곡조. 가사는 나중에 붙었다.",
+    "youtube": [
+      {"title": "원곡 악보 버전", "url": "https://www.youtube.com/watch?v=Rvp-RFpgXA0"},
+      {"title": "Leo Rojas", "url": "https://www.youtube.com/watch?v=8kQZHYbZkLs"},
+      {"title": "영어 번안(Simon & Garfunkel)", "url": "https://www.youtube.com/watch?v=i6d3yVq1Xtw"},
+      {"title": "스페인어 버전(Plácido Domingo)", "url": "https://www.youtube.com/watch?v=YSY3zPluWCk"}
+    ],
+    "image": "covers/.jpg"
+  },
+  {
+    "id": "men-revenant-de-sainte-helene",
+    "title": "M'en revenant de Sainte-Hélène",
+    "year": "?",
+    "artist": [],
+    "songwriters": ["Traditional"],
+    "language": ["프랑스어"],
+    "countries": ["CA"],
+    "tags": ["민요"],
+    "memo": "프랑스 민요에서 이어져 온 퀘벡 민요.",
+    "youtube": [
+      {"title": "Joël Legendre (Soirée Canadienne)", "url": "https://www.youtube.com/watch?v=8l9sPGTesZ4"},
+      {"title": "QW4RTZ", "url": "https://www.youtube.com/watch?v=-ZzZtjpaSS8"}
+    ],
+    "image": "covers/sainte-helene.jpg"
+  },
+  {
+    "id": "volare",
+    "title": "Nel blu, dipinto di blu",
+    "year": "1958",
+    "artist": ["Domenico Modugno"],
+    "songwriters": ["Domenico Modugno","Franco Migliacci"],
+    "language": ["이탈리아어"],
+    "countries": ["IT"],
+    "tags": ["팝","샹송"],
+    "memo": "'파랗게 물든 푸르름 속에서'. 흔히 'Volare'로 알려진 도메니코 모두뇨의 대표곡.",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=6jWsIpAbo-8"},
+      {"title": "Gipsy Kings의 플라멩코 버전", "url": "https://www.youtube.com/watch?v=qmbx4_TQbkA"}
+    ],
+    "image": "covers/domenico-modugno.jpg"
+  },
+  {
+    "id": "yuki-no-hana",
+    "title": "雪の華 (눈의꽃)",
+    "year": "2003",
+    "artist": ["Mika Nakashima (中島美嘉)"],
+    "songwriters": ["Satomi","松本良喜"],
+    "language": ["일본어"],
+    "countries": ["JP"],
+    "tags": ["발라드"],
+    "memo": " 첫눈을 함께 맞으며. 한국에서는 박효신의 번안곡으로 유명하다.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=mF5Qq2YheTg"},
+      {"title": "THE FIRST TAKE", "url": "https://www.youtube.com/watch?v=fcVHGZVCkDI"}
+    ],
+    "image": "covers/yuki-no-hana.jpg"
+  },
+  {
+    "id": "bling-bang-bang-born",
+    "title": "Bling-Bang-Bang-Born",
+    "year": "2024",
+    "artist": ["Creepy Nuts"],
+    "songwriters": ["R-指定","DJ松永"],
+    "language": ["일본어"],
+    "countries": ["JP"],
+    "tags": ["애니메이션","힙합","JPOP"],
+    "memo": "애니메이션 <마슐> 오프닝곡.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=mLW35YMzELE"},
+      {"title": "THE FIRST TAKE", "url": "https://www.youtube.com/watch?v=H6FUBWGSOIc"}
+    ],
+    "image": "covers/bbbb.jpg"
+  },
+  {
+    "id": "bright-side",
+    "title": "Always Look on the Bright Side of Life",
+    "year": "1979",
+    "artist": ["Monty Python"],
+    "songwriters": ["Eric Idle"],
+    "language": ["영어"],
+    "countries": ["GB"],
+    "tags": ["코미디","영화음악","뮤직홀"],
+    "memo": "코미디 영화 <라이프 오브 브라이언> 삽입곡. 삶의 밝은 면을 보라구!",
+    "youtube": [
+      {"title": "영화 장면", "url": "https://www.youtube.com/watch?v=uAzwji5Cfmk"},
+      {"title": "Lyric Video", "url": "https://www.youtube.com/watch?v=X_-q9xeOgG4"}
+    ],
+    "image": "covers/monty-python.jpg"
+  },
+  {
+    "id": "odoru-pompokolin",
+    "title": "おどるポンポコリン (춤춰요 폼포코링)",
+    "year": "1990",
+    "artist": ["B.B.Queens"],
+    "songwriters": ["織田哲郎","さくらももこ"],
+    "language": ["일본어"],
+    "countries": ["JP"],
+    "tags": ["애니메이션","JPOP"],
+    "memo": "일본의 국민 애니메이션 <마루코는 아홉살>의, 조금 엉뚱한 엔딩곡.",
+    "youtube": [
+      {"title": "무대영상", "url": "https://www.youtube.com/watch?v=-r4DIbDe0DM"},
+      {"title": "애니메이션", "url": "https://www.youtube.com/watch?v=OmTJQVnNq5Y"},
+      {"title": "Ado 버전", "url": "https://www.youtube.com/watch?v=TZYqDl19qLQ"}
+    ],
+    "image": "covers/pompokolin.jpg"
+  },
+  {
+    "id": "la-gata",
+    "title": "La Gata Bajo La Lluvia",
+    "year": "1981",
+    "artist": ["Rocío Dúrcal"],
+    "songwriters": ["Rafael Pérez Botija"],
+    "language": ["스페인어"],
+    "countries": ["ES"],
+    "tags": ["발라드","이별"],
+    "memo": "'빗속의 고양이', 멕시코에서 크게 흥항한 서정적인 곡.",
+    "youtube": [
+      {"title": "영상 (가사)", "url": "https://www.youtube.com/watch?v=lOi4KbGuNJU"}
+    ],
+    "image": "covers/la-gata.jpg"
+  },
+  {
+    "id": "pepas",
+    "title": "Pepas",
+    "year": "2021",
+    "artist": ["Farruko"],
+    "songwriters": ["Andy Bauza","Ghetto","Farruko","Franklin Jovani Martínez","José Carlos García","Juan Manuel Gómez","K4G","Sharo Towers","Víctor Alonso Cárdenas"],
+    "language": ["스페인어"],
+    "countries": ["PR"],
+    "tags": ["일렉트로닉","라틴","과라차"],
+    "memo": "파티 느낌 나는 2021년 라틴 히트곡.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=y8trd3gjJt0"}
+    ],
+    "image": "covers/pepas.jpg"
+  },
+  {
+    "id": "yi-jian-mei",
+    "title": "一翦梅 (일전매)",
+    "year": "1983",
+    "artist": ["Fei Yu Qing (費玉清)"],
+    "songwriters": [""],
+    "language": ["중국어"],
+    "countries": ["TW"],
+    "tags": ["밈","만도팝","발라드"],
+    "memo": "Yi Jian Mei - 한 송이 매화. 'Xue hua piao piao~' 밈으로 유명한 곡.",
+    "youtube": [
+      {"title": "원곡(리마스터)", "url": "https://www.youtube.com/watch?v=Licrt4vC5BM"},
+      {"title": "조금 더 현대적인 버전", "url": "https://www.youtube.com/watch?v=W8x4m-qpmJ8"}
+    ],
+    "image": "covers/일전매.jpg"
+  },
+  {
+    "id": "la-maritza",
+    "title": "La Maritza",
+    "year": "1968",
+    "artist": ["Sylvie Vartan"],
+    "songwriters": ["Jean Renard","Pierre Delanoë"],
+    "language": ["프랑스어"],
+    "countries": ["FR","BG"],
+    "tags": ["샹송"],
+    "memo": "마리차 강을 그리워하며.",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=Mdu0MZwJCRo"}
+    ],
+    "image": "covers/sylvie-vartan.jpg"
+  },
+  {
+    "id": "mr-jambo",
+    "title": "Mr. Jambo",
+    "year": "2026",
+    "artist": ["Kyle Gordon"],
+    "songwriters": ["Kyle Gordon","Sam Gordon","Jamie Siegel"],
+    "language": ["영어","줄루어"],
+    "countries": ["US","SZ"],
+    "tags": ["코미디"],
+    "memo": "아프리카를 여행하는 미국인 관광객을 풍자하는 곡.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=qJBm1n8JUZ8"}
+    ],
+    "image": "covers/mr-jambo.jpg"
+  },
+  {
+    "id": "jai-deux-passions",
+    "title": "J'ai deux passions",
+    "year": "2020",
+    "artist": [],
+    "songwriters": ["FAME","Fanfare de lutte"],
+    "language": ["프랑스어"],
+    "countries": ["FR"],
+    "tags": ["민중가요"],
+    "memo": "프랑스 시위에 쓰이는 곡. '내겐 두 가지 열정이 있어'",
+    "youtube": [
+      {"title": "가사", "url": "https://www.youtube.com/watch?v=KZon1HPN7Ec"}
+    ],
+    "image": "covers/france.jpg"
+  },
+  {
+    "id": "toccata-and-fugue",
+    "title": "토카타와 푸가 라단조 (Toccata und Fuge in d-Moll)",
+    "year": "",
+    "artist": [],
+    "songwriters": ["Johann Sebastian Bach"],
+    "language": [],
+    "countries": ["DE"],
+    "tags": ["바로크","클래식"],
+    "memo": "시작 부분이 유명한 바흐의 오르간 곡.",
+    "youtube": [
+      {"title": "음악", "url": "https://www.youtube.com/watch?v=ho9rZjlsyYY"}
+    ],
+    "image": "covers/bach.jpg"
+  },
+  {
+    "id": "lumiere",
+    "title": "Lumière",
+    "year": "2025",
+    "artist": ["Alice Duport-Percier"],
+    "songwriters": ["Lorien Testard"],
+    "language": ["프랑스어","인공어"],
+    "countries": ["FR"],
+    "tags": ["게임음악","클래식"],
+    "memo": "게임 <클레르 옵스퀴르: 33 원정대> 삽입곡.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=LpNVf8sczqU"}
+    ],
+    "image": "covers/clair-obscur.jpg"
+  },
+  {
+    "id": "chicken-in-the-corn",
+    "title": "Chicken in the Corn",
+    "year": "2013",
+    "artist": ["Brushy One String"],
+    "songwriters": ["Brushy One String"],
+    "language": ["영어"],
+    "countries": ["JM"],
+    "tags": ["레게","블루스"],
+    "memo": "한 줄 기타를 연주하는 모습과 함께, 유튜브에서 크게 히트한 곡.",
+    "youtube": [
+      {"title": "영상", "url": "https://www.youtube.com/watch?v=E8H-67ILaqc"},
+      {"title": "Into The Great Wide Open 2014", "url": "https://www.youtube.com/watch?v=dUIn95xZuJw"}
+    ],
+    "image": "covers/chicken-in-the-corn.jpg"
+  },
+  {
+    "id": "asliyah",
+    "title": "أصلية",
+    "year": "2024",
+    "artist": ["Asayel (أصايل)"],
+    "songwriters": ["Asayel"],
+    "language": ["아랍어","영어"],
+    "countries": ["SA"],
+    "tags": ["힙합"],
+    "memo": "특이한 아랍 힙합.",
+    "youtube": [
+      {"title": "MV", "url": "https://youtu.be/HU_i544FYOU?si=wbtrokP5kmtjEQAu"}
+    ],
+    "image": "covers/asayel-asliyah.jpg"
+  },
+  {
+    "id": "tondoho-mba",
+    "title": "Tondoho Mba",
+    "year": "1982",
+    "artist": ["Eko Roosevelt Louis"],
+    "songwriters": ["Eko Roosevelt Louis"],
+    "language": ["바탕가어"],
+    "countries": ["CM"],
+    "tags": ["디스코","펑크","마코사"],
+    "memo": "브라스 사운드가 첨가된 아프로 디스코 곡.",
+    "youtube": [
+      {"title": "음원", "url": "https://youtu.be/qghXv3s2_Ig?si=Sp1l1bnTBgT9Pq3v"}
+    ],
+    "image": "covers/tondoho-mba.jpg"
+  },
+  {
+    "id": "flop",
+    "title": "Flop",
+    "year": "2018",
+    "artist": ["재달"],
+    "songwriters": ["재달"],
+    "language": ["한국어","영어"],
+    "countries": ["KR"],
+    "tags": ["힙합"],
+    "memo": "예전에 좋아하던 힙합 곡.",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=qsx70umBeaI"}
+    ],
+    "image": "covers/재달-period.jpg"
+  },
+  {
+    "id": "gochu-jamjari",
+    "title": "고추잠자리",
+    "year": "1981",
+    "artist": ["조용필"],
+    "songwriters": ["조용필","김순곤"],
+    "language": ["한국어"],
+    "countries": ["KR"],
+    "tags": ["프로그레시브","사이키델릭록"],
+    "memo": "나는 아직은 어린가봐 그런가봐",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=ZGiU2kGgkZM"}
+    ],
+    "image": "covers/조용필-3.jpg"
+  },
+  {
+    "id": "ijeoya-handaneun",
+    "title": "잊어야 한다는 마음으로",
+    "year": "1992",
+    "artist": ["김광석"],
+    "songwriters": ["김광석"],
+    "language": ["한국어"],
+    "countries": ["KR"],
+    "tags": ["포크","포크록","이별"],
+    "memo": "김광석 3집의 대표곡.",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=Fy9SW-cf-74"}
+    ],
+    "image": "covers/김광석-3.jpg"
+  },
+  {
+    "id": "god-ish",
+    "title": "神っぽいな (신 같네)",
+    "year": "2021",
+    "artist": ["Hatsune Miku (初音ミク)"],
+    "songwriters": ["PINOCCHIOP"],
+    "language": ["일본어"],
+    "countries": ["JP"],
+    "tags": ["보컬로이드"],
+    "memo": "특이한 느낌의 보컬로이드 곡.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=EHBFKhLUVig"},
+      {"title": "25시, 나이트 코드에서.", "url": "https://www.youtube.com/watch?v=jRuMcrmGem8"}
+    ],
+    "image": "covers/god-ish.jpg"
   }
 ]
