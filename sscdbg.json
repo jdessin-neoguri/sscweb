@@ -1658,7 +1658,7 @@
       {"title": "독일어 가사 (Clare College Singers)", "url": "https://www.youtube.com/watch?v=9p97sxREC00"},
       {"title": "오스트리아 Styer에서의 합창 퍼포먼스", "url": "https://www.youtube.com/watch?v=3BS9ohD1R5g"}
     ],
-    "image": "covers/stille-nacht-heilige-nacht.jpg"
+    "image": "covers/christmas.jpg"
   },
   {
     "id": "la-seine-vanessa-paradis",
@@ -11678,7 +11678,7 @@
   {
     "id": "toccata-and-fugue",
     "title": "토카타와 푸가 라단조 (Toccata und Fuge in d-Moll)",
-    "year": "",
+    "year": "18c",
     "artist": [],
     "songwriters": ["Johann Sebastian Bach"],
     "language": [],
@@ -11723,7 +11723,7 @@
   },
   {
     "id": "asliyah",
-    "title": "أصلية",
+    "title": "أصلية (Asliyah)",
     "year": "2024",
     "artist": ["Asayel (أصايل)"],
     "songwriters": ["Asayel"],
@@ -11871,5 +11871,317 @@
       {"title": "MV", "url": "https://www.youtube.com/watch?v=r6zIGXun57U"}
     ],
     "image": "covers/legends-never-die.jpg"
+  },
+  {
+    "id": "thats-amore",
+    "title": "That's Amore",
+    "year": "1953",
+    "artist": ["Dean Martin"],
+    "songwriters": ["Harry Warren","Jack Brooks"],
+    "language": ["영어","이탈리아어"],
+    "countries": ["US"],
+    "tags": ["나폴리","팝"],
+    "memo": "나폴리 느낌을 낸 사랑 노래.",
+    "youtube": [
+      {"title": "Lyric Video", "url": "https://www.youtube.com/watch?v=RUz1pZ_LujU"}
+    ],
+    "image": "covers/thats-amore.jpg"
+  },
+  {
+    "id": "the-end-of-the-world",
+    "title": "The End of the World",
+    "year": "1962",
+    "artist": ["Skeeter Davis"],
+    "songwriters": ["Arthur Kent","Sylvia Dee"],
+    "language": ["영어"],
+    "countries": ["US"],
+    "tags": ["컨트리","팝", "이별"],
+    "memo": "세상의 끝과 같은 이별.",
+    "youtube": [
+      {"title": "원곡", "url": "https://www.youtube.com/watch?v=DsY_kocbWaM"},
+      {"title": "Sienna Spiro 버전 (<어벤져스:둠스데이> 버전)", "url": "https://www.youtube.com/watch?v=_e2zsZGYQ_g"}
+    ],
+    "image": "covers/the-end-of-the-world.jpg"
+  },
+  {
+    "id": "yue-lai-yue-hao",
+    "title": "越来越好",
+    "year": "2001",
+    "artist": ["Song Zuying (宋祖英)"],
+    "songwriters": ["车行","李昕"],
+    "language": ["중국어"],
+    "countries": ["CN"],
+    "tags": ["선전가요","밈"],
+    "memo": "'점점 더 좋아지는' 생활에 대하여. Yue Lai Yue Hao",
+    "youtube": [
+      {"title": "CCTV春晚", "url": "https://www.youtube.com/watch?v=aFqr7lRGHzs"},
+      {"title": "오케스트라 버전", "url": "https://www.youtube.com/watch?v=rgTUqZu1oJY"},
+      {"title": "아카펠라 버전 (밈)", "url": "https://www.youtube.com/watch?v=bsT3EA6qG6c"}
+    ],
+    "image": "covers/yuelaiyuehao.jpg"
+  },
+  {
+    "id": "joy-to-the-world",
+    "title": "Joy to the World",
+    "year": "1719",
+    "artist": [],
+    "songwriters": ["Isaac Watts","Lowell Mason","Georg Friedrich Händel"],
+    "language": ["영어"],
+    "countries": ["GB"],
+    "tags": ["크리스마스","종교음악"],
+    "memo": "'기쁘다 구주 오셨네'. 성경 시편과 헨델의 멜로디를 차용한 곡.",
+    "youtube": [
+      {"title": "Gabriel Trumpet Ensemble & The Tabernacle Choir (2017)", "url": "https://www.youtube.com/watch?v=7r3VVMUhAxU"},
+      {"title": "가사", "url": "https://youtu.be/30OaM6b48k8?si=dzkDDoPTWbMPj9_n"}
+    ],
+    "image": "covers/christmas.jpg"
+  },
+  {
+    "id": "santa-claus-is-coming",
+    "title": "Santa Claus Is Comin' to Town",
+    "year": "1934",
+    "artist": [],
+    "songwriters": ["J. Fred Coots","Haven Gillespie"],
+    "language": ["영어"],
+    "countries": ["US"],
+    "tags": ["크리스마스"],
+    "memo": "유명한 크리스마스 캐롤.",
+    "youtube": [
+      {"title": "Frank Sinatra", "url": "https://www.youtube.com/watch?v=8Q94C9FRRpM"},
+      {"title": "Mariah Carey", "url": "https://www.youtube.com/watch?v=OsyxFkYZ-aU"},
+      {"title": "Michael Bublé", "url": "https://www.youtube.com/watch?v=R8CBoVc_OMI"}
+    ],
+    "image": "covers/christmas.jpg"
+  },
+  {
+    "id": "rudolph",
+    "title": "Rudolph, the Red-Nosed Reindeer",
+    "year": "1949",
+    "artist": ["Gene Autry"],
+    "songwriters": ["Johnny Marks"],
+    "language": ["영어"],
+    "countries": ["US"],
+    "tags": ["크리스마스","문학"],
+    "memo": "동명의 동화를 바탕으로 한 곡. 루돌프 사슴 코",
+    "youtube": [
+      {"title": "Gene Autry", "url": "https://www.youtube.com/watch?v=44bL90HP0Ys"},
+      {"title": "Dean Martin", "url": "https://www.youtube.com/watch?v=M47xvJE6GAg"}
+    ],
+    "image": "covers/rudolph.jpg"
+  },
+  {
+    "id": "burrito-sabanero",
+    "title": "El Burrito Sabanero (El Burrito de Belén)",
+    "year": "1972",
+    "artist": ["Simón Díaz"],
+    "songwriters": ["Hugo Blanco"],
+    "language": ["스페인어"],
+    "countries": ["VE"],
+    "tags": ["크리스마스","라틴"],
+    "memo": "'초원의 작은 당나귀', 라틴아메리카를 대표하는 캐롤 중 하나.",
+    "youtube": [
+      {"title": "Mundo Canticuentos", "url": "https://www.youtube.com/watch?v=lJawRaON8h0"},
+      {"title": "David Bisbal", "url": "https://www.youtube.com/watch?v=cbgCFy8YR7E"}
+    ],
+    "image": "covers/burrito-sabanero.jpg"
+  },
+  {
+    "id": "underneath-the-tree",
+    "title": "Underneath the Tree",
+    "year": "2013",
+    "artist": ["Kelly Clarkson"],
+    "songwriters": ["Kelly Clarkson","Greg Kurstin"],
+    "language": ["영어"],
+    "countries": ["US"],
+    "tags": ["크리스마스","팝"],
+    "memo": "대표적 현대 캐롤 중 하나.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=EM2Fnp_qnE8"}
+    ],
+    "image": "covers/underneath-the-tree.jpg"
+  },
+  {
+    "id": "all-the-stars",
+    "title": "All The Stars",
+    "year": "2018",
+    "artist": ["Kendrick Lamar","SZA"],
+    "songwriters": ["Kendrick Duckworth","Mark Spears","Al Shuckburgh","Solána Rowe","Anthony Tiffith"],
+    "language": ["영어"],
+    "countries": ["US"],
+    "tags": ["팝랩","R&B","힙합","영화음악"],
+    "memo": "영화 <블랙 팬서> 사운드트랙.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=JQbjS0_ZfJ0"}
+    ],
+    "image": "covers/black-panther.jpg"
+  },
+  {
+    "id": "immigrant-song",
+    "title": "Immigrant Song",
+    "year": "1970",
+    "artist": ["Led Zeppelin"],
+    "songwriters": ["Jimmy Page","Robert Plant"],
+    "language": ["영어"],
+    "countries": ["GB"],
+    "tags": ["하드록","메탈"],
+    "memo": "북유럽 신화를 바탕으로 한 곡. 영화 <토르:라그나로크> 삽입곡으로도 유명",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=y8OtzJtp-EM"}
+    ],
+    "image": "covers/led-zepplin-3.jpg"
+  },
+  {
+    "id": "only-you",
+    "title": "Only You (And You Alone)",
+    "year": "1955",
+    "artist": ["The Platters"],
+    "songwriters": ["Buck Ram"],
+    "language": ["영어"],
+    "countries": ["US"],
+    "tags": ["두왑","R&B","소울"],
+    "memo": "더 플래터스의 1950년대 두왑 곡. 여러 영화 등에서 사용되었다.",
+    "youtube": [
+      {"title": "The Platters", "url": "https://www.youtube.com/watch?v=rAUJSc6unAg"}
+    ],
+    "image": "covers/only-you-the-platters.jpg"
+  },
+  {
+    "id": "song-for-denise",
+    "title": "Song for Denise",
+    "year": "1985",
+    "artist": ["Piano Fantasia"],
+    "songwriters": ["Michaël Bijaoui"],
+    "language": [],
+    "countries": ["FR"],
+    "tags": ["밈","디스코"],
+    "memo": "Wide Putin Walking 밈으로 유명한 곡.",
+    "youtube": [
+      {"title": "원곡(?)", "url": "https://www.youtube.com/watch?v=wHff7sABAvs"},
+      {"title": "Maxi Version(밈)", "url": "https://www.youtube.com/watch?v=stdyhfeYxxI"}
+    ],
+    "image": "covers/song-for-denise.jpg"
+  },
+  {
+    "id": "nunta-nicolae-guta-sorina",
+    "title": "Nunta",
+    "year": "2012",
+    "artist": ["Nicolae Guță","Sorina"],
+    "songwriters": ["Nicolae Guță"],
+    "language": ["루마니아어"],
+    "countries": ["RO"],
+    "tags": ["마넬레","팝","댄스"],
+    "memo": "신나는 발칸식 파티 음악.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=KvQNQ6ivSXs"},
+      {"title": "Maco Mamuko의 롬어 버전 'Whiskey, Cola & Tequila'.", "url": "https://www.youtube.com/watch?v=aBrN0k0Phtc"}
+    ],
+    "image": "covers/nunta-nicolae-guta-sorina.jpg"
+  },
+  {
+    "id": "flower-in-a-hurricane",
+    "title": "Flower in a Hurricane",
+    "year": "2026",
+    "artist": ["Justice","Tame Impala","SZA","King Gizzard & the Lizard Wizard"],
+    "songwriters": ["Gaspard Augé","Xavier de Rosnay","Kevin Parker","Solana Rowe","Stu Mackenzie","Ambrose Kenny-Smith","Nicholas Craig","Joey Walker","Lucas Harwood","Michael Cavanagh","Sarah Aarons"],
+    "language": ["영어"],
+    "countries": ["FR","US","AU"],
+    "tags": ["게임음악","일렉트로닉","록"],
+    "memo": "게임 <GTA 6> 삽입곡.",
+    "youtube": [
+      {"title": "음악", "url": "https://www.youtube.com/watch?v=5dPwBWvmcbQ"}
+    ],
+    "image": "covers/gta6.jpg"
+  },
+  {
+    "id": "u-n-owen-was-her",
+    "title": "U.N.オーエンは彼女なのか？ (U. N. 오웬은 그녀인가?)",
+    "year": "2002",
+    "artist": ["上海アリス幻樂団 (상하이 앨리스 환악단)"],
+    "songwriters": ["ZUN"],
+    "language": [],
+    "countries": ["JP"],
+    "tags": ["게임음악"],
+    "memo": "동방 프로젝트 게임 <동방홍마향> 보스 테마곡. 불협화음에서 나오는 기괴함이 인상적인 곡",
+    "youtube": [
+      {"title": "음악", "url": "https://www.youtube.com/watch?v=zPDQu-_KZBw"}
+    ],
+    "image": "covers/u-n-owen-was-her.jpg"
+  },
+  {
+    "id": "immigres-bitim-rew",
+    "title": "Immigrés - Bitim Rew",
+    "year": "1984",
+    "artist": ["Youssou N'Dour"],
+    "songwriters": ["Youssou N'Dour"],
+    "language": ["월로프어"],
+    "countries": ["SN"],
+    "tags": ["음발락","아프로팝"],
+    "memo": "세네갈 전통 리듬을 바탕으로 한, 이민자들에 대한 곡.",
+    "youtube": [
+      {"title": "라이브 (Athens 1987)", "url": "https://www.youtube.com/watch?v=t975zX-pVlE"},
+      {"title": "음원", "url": "https://youtu.be/EwtezlZbdss?si=4hw8Vkh14g3niHJ0"}
+    ],
+    "image": "covers/immigres-youssou-ndour.jpg"
+  },
+  {
+    "id": "guitar-loneliness-and-blue-planet",
+    "title": "ギターと孤独と蒼い惑星 (기타와 고독과 푸른 행성)",
+    "year": "2022",
+    "artist": ["結束バンド (Kessoku Band)"],
+    "songwriters": ["ZAQ","音羽-otoha-"],
+    "language": ["일본어"],
+    "countries": ["JP"],
+    "tags": ["애니메이션","록","인디"],
+    "memo": "애니메이션 <봇치 더 록!> 삽입곡.",
+    "youtube": [
+      {"title": "Lyric Video", "url": "https://www.youtube.com/watch?v=B7BxrAAXl94"}
+    ],
+    "image": "covers/guitar-loneliness-and-blue-planet.jpg"
+  },
+  {
+    "id": "sakura-sakura",
+    "title": "さくらさくら (사쿠라사쿠라)",
+    "year": "19c?",
+    "artist": [],
+    "songwriters": ["Traditional"],
+    "language": ["일본어"],
+    "countries": ["JP"],
+    "tags": ["민요","꽃"],
+    "memo": "에도 시대 어린이들의 쟁 연습곡.",
+    "youtube": [
+      {"title": "NHK도쿄어린이합창단", "url": "https://www.youtube.com/watch?v=7fahl47XcPA"},
+      {"title": "가사 (+독음)", "url": "https://www.youtube.com/watch?v=0Hvo4Db3NT8"}
+    ],
+    "image": "covers/sakura.jpg"
+  },
+  {
+    "id": "einheitsfrontlied",
+    "title": "Einheitsfrontlied",
+    "year": "1934",
+    "artist": [],
+    "songwriters": ["Bertolt Brecht","Hanns Eisler"],
+    "language": ["독일어"],
+    "countries": ["DE"],
+    "tags": ["공산주의","사회주의","민중가요"],
+    "memo": "1930년대 나치즘에 대항하는 좌파 진영 '통일전선'에 관한 노래. 여러 언어로 번안되어 불려진다.",
+    "youtube": [
+      {"title": "가사 (영어 번역)", "url": "https://www.youtube.com/watch?v=Ptl4pT7Fl1Y"}
+    ],
+    "image": "covers/communism.jpg"
+  },
+  {
+    "id": "lemon-tree",
+    "title": "Lemon Tree",
+    "year": "1995",
+    "artist": ["Fool's Garden"],
+    "songwriters": ["Peter Freudenthaler","Volker Hinkel"],
+    "language": ["영어"],
+    "countries": ["DE"],
+    "tags": ["팝","버블검"],
+    "memo": "I wonder how, I wonder why",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=wCQfkEkePx8"}
+    ],
+    "image": "covers/lemon-tree.jpg"
   }
 ]
