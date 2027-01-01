@@ -400,7 +400,7 @@
       {"title": "원곡(?)", "url": "https://www.youtube.com/watch?v=Gz2Jq8iYruI"},
       {"title": "MV, 록 느낌", "url": "https://www.youtube.com/watch?v=U_EgeFUTbW4"}
     ],
-    "image": "covers/남아당자강.jpg"
+    "image": "covers/황비홍.jpg"
   },
   {
     "id": "sogno-di-volare-christopher-tin",
@@ -3423,7 +3423,7 @@
     "youtube": [
       {"title": "가장 유명한 Rokiczanka 버전. (2013)", "url": "https://www.youtube.com/watch?v=hp4endJMu1E"}
     ],
-    "image": "covers/w-moim-ogródecku.jpg"
+    "image": "covers/poland.jpg"
   },
   {
     "id": "guantanamera-jose-marti",
@@ -3695,8 +3695,8 @@
     "id": "mas-que-nada-jorge-ben",
     "title": "Mas Que Nada",
     "year": "1963",
-    "artist": ["Jorge Ben"],
-    "songwriters": ["Jorge Ben"],
+    "artist": ["Jorge Ben Jor"],
+    "songwriters": ["Jorge Ben Jor"],
     "language": ["포르투갈어"],
     "countries": ["BR"],
     "tags": ["삼바", "보사노바"],
@@ -3766,7 +3766,7 @@
       {"title": "영화", "url": "https://www.youtube.com/watch?v=cL4uhaQ58Rk"},
       {"title": "음원", "url": "https://www.youtube.com/watch?v=5U-JroWwFkw"}
     ],
-    "image": "covers/v-maroon-5.jpg"
+    "image": "covers/lost-stars.jpg"
   },
   {
     "id": "sugar-maroon-5",
@@ -6669,7 +6669,7 @@
     "youtube": [
       {"title": "MV", "url": "https://www.youtube.com/watch?v=4NRXx6U8ABQ"}
     ],
-    "image": "covers/after-hours-the-weeknd.jpg"
+    "image": "covers/blinding-lights.jpg"
   },
   {
     "id": "save-your-tears-the-weeknd",
@@ -12183,5 +12183,385 @@
       {"title": "MV", "url": "https://www.youtube.com/watch?v=wCQfkEkePx8"}
     ],
     "image": "covers/lemon-tree.jpg"
+  },
+  {
+    "id": "la-tribu-de-dana",
+    "title": "La tribu de Dana",
+    "year": "1998",
+    "artist": ["Manau"],
+    "songwriters": ["Martial Tricoche","Cédric Soubiron","Hervé Lardic"],
+    "language": ["프랑스어"],
+    "countries": ["FR"],
+    "tags": ["힙합","팝","켈트"],
+    "memo": "'다나의 부족', 브르타뉴 전통 멜로디를 기반으로 한 랩.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=80hMEKlLVgQ"}
+    ],
+    "image": "covers/la-tribu-de-dana.jpg"
+  },
+  {
+    "id": "suavemente",
+    "title": "Suavemente",
+    "year": "1998",
+    "artist": ["Elvis Crespo"],
+    "songwriters": ["Elvis Crespo"],
+    "language": ["스페인어"],
+    "countries": ["PR"],
+    "tags": ["메렝게"],
+    "memo": "아주 유명한 메렝게 곡.",
+    "youtube": [
+      {"title": "MV", "url": "https://youtu.be/WPiEbYSF9kE?si=3QFQcQ1gW9OLdCH7"}
+    ],
+    "image": "covers/suavemente.jpg"
+  },
+  {
+    "id": "czerwone-jagody",
+    "title": "Czerwone Jagody",
+    "year": "?",
+    "artist": [],
+    "songwriters": ["Traditional"],
+    "language": ["폴란드어"],
+    "countries": ["PL"],
+    "tags": ["민요"],
+    "memo": "붉은 베리들.",
+    "youtube": [
+      {"title": "가사 (영어 번역)", "url": "https://youtu.be/iQOf0XR6JWI?si=A97POPs6_jTGdyUU"}
+    ],
+    "image": "covers/poland.jpg"
+  },
+  {
+    "id": "agitations-tropicales",
+    "title": "AGITATIONS TROPICALES",
+    "year": "2015",
+    "artist": ["L'Impératrice"],
+    "songwriters": ["L'Impératrice"],
+    "language": ["프랑스어"],
+    "countries": ["FR"],
+    "tags": ["일렉트로닉","디스코"],
+    "memo": "열대의 흥분과 설렘에 관한 프렌치 누디스코.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=jda_k6r9R1A"}
+    ],
+    "image": "covers/odyssee-limperatice.jpg"
+  },
+  {
+    "id": "la-lune",
+    "title": "LA LUNE",
+    "year": "2015",
+    "artist": ["L'Impératrice"],
+    "songwriters": ["L'Impératrice"],
+    "language": ["프랑스어"],
+    "countries": ["FR"],
+    "tags": ["일렉트로닉","디스코","달"],
+    "memo": "몽환적인 밤의 디스코. 알고리즘 따라 찾은 곡",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=RZmEFQGc_D0"}
+    ],
+    "image": "covers/odyssee-limperatice.jpg"
+  },
+  {
+    "id": "pais-tropical",
+    "title": "País Tropical",
+    "year": "1969",
+    "artist": ["Wilson Simonal"],
+    "songwriters": ["Jorge Ben Jor"],
+    "language": ["포르투갈어"],
+    "countries": ["BR"],
+    "tags": ["삼바","MPB"],
+    "memo": "'열대의 나라', 브라질을 대표하는 삼바 곡 중 하나.",
+    "youtube": [
+      {"title": "초기 녹음 (Wilson Simonal)", "url": "https://www.youtube.com/watch?v=Kksj-20AY_c"},
+      {"title": "Jorge Ben Jor 버전", "url": "https://youtu.be/JzByVhWju88?si=1-67cCTKz4OiNDbP"}
+    ],
+    "image": "covers/pais-tropical.jpg"
+  },
+  {
+    "id": "ce-nest-pas-bon",
+    "title": "Ce n'est pas bon",
+    "year": "2018",
+    "artist": ["Kiff No Beat"],
+    "songwriters": ["Franck Guy Mares Konan","Zéréhoué Diyilem Bassa","Jonathan Charley Kouakou","Gnahore Okou Camille Gnagbo","Brice N'wolé","Mike Kevin Gbaguidi"],
+    "language": ["프랑스어"],
+    "countries": ["CI"],
+    "tags": ["힙합"],
+    "memo": "어쩌다 찾은 코트디부아르 힙합 곡",
+    "youtube": [
+      {"title": "MV", "url": "https://youtu.be/MO0wH2SBZUo?si=nPR_rvTpw6Njf4X0"}
+    ],
+    "image": "covers/ce-nest-pas-bon.jpg"
+  },
+  {
+    "id": "hit-the-road-jack",
+    "title": "Hit the Road Jack",
+    "year": "1960",
+    "artist": ["Ray Charles"],
+    "songwriters": ["Percy Mayfield"],
+    "language": ["영어"],
+    "countries": ["US"],
+    "tags": ["R&B"],
+    "memo": "레이 찰스의 대표곡.",
+    "youtube": [
+      {"title": "Lyric Video", "url": "https://www.youtube.com/watch?v=uSiHqxgE2d0"}
+    ],
+    "image": "covers/HTRJ.jpg"
+  },
+  {
+    "id": "nothings-gonna-stop-us-now",
+    "title": "Nothing's Gonna Stop Us Now",
+    "year": "1987",
+    "artist": ["Starship"],
+    "songwriters": ["Diane Warren","Albert Hammond"],
+    "language": ["영어"],
+    "countries": ["US"],
+    "tags": ["소프트록","영화음악"],
+    "memo": "영화 <마네킹> 주제가. 광동어 버전으로도 흥행했다(별도 수록).",
+    "youtube": [
+      {"title": "MV", "url": "https://youtu.be/3wxyN3z9PL4?si=92CnDGhaDb_QBm9u"}
+    ],
+    "image": "covers/nothings-gonna-stop-us-now.jpg"
+  },
+  {
+    "id": "gam-oi-gam-zou",
+    "title": "敢愛敢做 (감애감주)",
+    "year": "1987",
+    "artist": ["George Lam (林子祥)"],
+    "songwriters": ["Diane Warren","Albert Hammond"],
+    "language": ["광동어"],
+    "countries": ["HK"],
+    "tags": ["칸토팝"],
+    "memo": "Nothing's Gonna Stop Us Now의 광동어 번안곡. GTA6를 통해 다시 주목받았다.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=ISdnZCJd5vI"}
+    ],
+    "image": "covers/george-lam-70.jpg"
+  },
+  {
+    "id": "lub-npe-hu-ua-hmoob",
+    "title": "Lub Npe Hu Ua Hmoob",
+    "year": "1980s",
+    "artist": [],
+    "songwriters": ["张元奇","陶永华"],
+    "language": ["몽어"],
+    "countries": ["CN"],
+    "tags": ["민요"],
+    "memo": "'우리 이름은 묘족', 묘족(몽족) 전통 선율을 바탕으로 한 창작민요/민족찬가.",
+    "youtube": [
+      {"title": "가사 (+독음)", "url": "https://youtu.be/ys5Eofdrb3E?si=bUClu5GIqKI1Z873"}
+    ],
+    "image": "covers/hmong.jpg"
+  },
+  {
+    "id": "part-of-your-world",
+    "title": "Part of Your World",
+    "year": "1989",
+    "artist": ["Jodi Benson"],
+    "songwriters": ["Howard Ashman","Alan Menken"],
+    "language": ["영어"],
+    "countries": ["US"],
+    "tags": ["영화음악","애니메이션","디즈니"],
+    "memo": "영화 <인어공주> 삽입곡.",
+    "youtube": [
+      {"title": "원곡", "url": "https://youtu.be/SXKlJuO07eM?si=bAQ8bDOAJeoybLmN"},
+      {"title": "실사영화 (Halle)", "url": "https://www.youtube.com/watch?v=kf7Dss2gCe0"},
+      {"title": "한국어 번안 '저곳으로' (DANIELLE)", "url": "https://www.youtube.com/watch?v=ho0d4rf1LwY"}
+    ],
+    "image": "covers/little-mermaid.jpg"
+  },
+  {
+    "id": "jingunga",
+    "title": "진군가",
+    "year": "1970s?",
+    "artist": [],
+    "songwriters": ["장두진?","강만식?"],
+    "language": ["한국어"],
+    "countries": ["KR"],
+    "tags": ["군가"],
+    "memo": "개인적으로 좋아하는 고전 군가",
+    "youtube": [
+      {"title": "가사", "url": "https://www.youtube.com/watch?v=f1SHUPpMl3E"}
+    ],
+    "image": "covers/국군.jpg"
+  },
+  {
+    "id": "namhaengyeolcha",
+    "title": "남행열차",
+    "year": "1987",
+    "artist": ["김수희"],
+    "songwriters": ["김진룡"],
+    "language": ["한국어"],
+    "countries": ["KR"],
+    "tags": ["트로트"],
+    "memo": "binary는 호남선",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=VAQV7_inmxg"}
+    ],
+    "image": "covers/김수희.jpg"
+  },
+  {
+    "id": "ojik-hanappunin-geudae",
+    "title": "오직 하나뿐인 그대",
+    "year": "1991",
+    "artist": ["심신"],
+    "songwriters": ["박건호","유영선"],
+    "language": ["한국어"],
+    "countries": ["KR"],
+    "tags": ["댄스"],
+    "memo": "그대여 그 마음속에 이대로 나를 담아둘 수 없는가",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=Kn6I19Wq7P0"}
+    ],
+    "image": "covers/심신.jpg"
+  },
+  {
+    "id": "ori-nalda",
+    "title": "오리 날다",
+    "year": "2003",
+    "artist": ["체리필터"],
+    "songwriters": ["체리필터"],
+    "language": ["한국어"],
+    "countries": ["KR"],
+    "tags": ["록"],
+    "memo": "오리는 원래 날 수 있다.",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=sgnjnNI5ktQ"}
+    ],
+    "image": "covers/체리필터-오리날다.jpg"
+  },
+  {
+    "id": "jugeul-mankeum-apaseo",
+    "title": "죽을 만큼 아파서",
+    "year": "2010",
+    "artist": ["MC몽","멜로우"],
+    "songwriters": ["MC몽","박장근","김건우"],
+    "language": ["한국어","영어"],
+    "countries": ["KR"],
+    "tags": ["힙합","일렉트로닉","밈"],
+    "memo": "제발 지옥 같은 여기서 날 꺼내줘",
+    "youtube": [
+      {"title": "음원", "url": "https://youtu.be/uJUzAMEeYfM?si=gRZUX6YcgnP4cxKT"}
+    ],
+    "image": "covers/mc몽-죽을만큼.jpg"
+  },
+  {
+    "id": "flight-of-the-bumblebee",
+    "title": "왕벌의 비행 (Полёт шмеля)",
+    "year": "1900",
+    "artist": [],
+    "songwriters": ["Nikolai Rimsky-Korsakov"],
+    "language": [],
+    "countries": ["RU"],
+    "tags": ["오페라","클래식","국민악파"],
+    "memo": "벌의 날갯짓을 표현한 곡. 오페라 <살탄 황제의 이야기> 중",
+    "youtube": [
+      {"title": "오케스트라", "url": "https://www.youtube.com/watch?v=aYAJopwEYv8"},
+      {"title": "피아노 독주 (Yuja Wang)", "url": "https://www.youtube.com/watch?v=8alxBofd_eQ"}
+    ],
+    "image": "covers/rimsky-korsakov.jpg"
+  },
+  {
+    "id": "arabesque-debussy",
+    "title": "Arabesque No.1",
+    "year": "1890?",
+    "artist": [],
+    "songwriters": ["Claude Debussy"],
+    "language": [],
+    "countries": ["FR"],
+    "tags": ["클래식","인상주의","피아노"],
+    "memo": "드뷔시 아라베스크 제1번 Andantino con moto.",
+    "youtube": [
+      {"title": "Maria João Pires", "url": "https://www.youtube.com/watch?v=JCTQTp1PdnA"}
+    ],
+    "image": "covers/debussy.jpg"
+  },
+  {
+    "id": "chopin-waltz-op64-no2",
+    "title": "쇼팽 왈츠 7번 (Op.64 No. 2)",
+    "year": "1847",
+    "artist": [],
+    "songwriters": ["Frédéric Chopin"],
+    "language": [],
+    "countries": ["PL"],
+    "tags": ["낭만주의","클래식","피아노"],
+    "memo": "쇼팽 왈츠 중 유명한 곡.",
+    "youtube": [
+      {"title": "Evgeny Kissin", "url": "https://www.youtube.com/watch?v=WVsGf1ag6Us"}
+    ],
+    "image": "covers/chopin.jpg"
+  },
+  {
+    "id": "chopin-waltz-op64-no1",
+    "title": "쇼팽 왈츠 6번 (Op.64 No. 1)",
+    "year": "1847",
+    "artist": [],
+    "songwriters": ["Frédéric Chopin"],
+    "language": [],
+    "countries": ["PL"],
+    "tags": ["낭만주의","클래식","피아노"],
+    "memo": "'Minute Waltz', '강아지 왈츠(Valse du petit chien)로 잘 알려진 곡.",
+    "youtube": [
+      {"title": "Valentina Lisitsa", "url": "https://www.youtube.com/watch?v=X2JCxapd5hU"}
+    ],
+    "image": "covers/chopin.jpg"
+  },
+  {
+    "id": "koinu-no-carnival",
+    "title": "小犬のカーニバル (강아지 카니발 ~강아지 왈츠~)",
+    "year": "2018",
+    "artist": ["EHAMIC"],
+    "songwriters": ["Frédéric Chopin","EHAMIC"],
+    "language": ["일본어"],
+    "countries": ["JP"],
+    "tags": ["애니메이션","보컬로이드","보사노바","밈"],
+    "memo": "쇼팽 Minute Waltz의 편곡 버전. 애니메이션 <클라시컬로이드> 삽입곡.",
+    "youtube": [
+      {"title": "음원", "url": "https://www.youtube.com/watch?v=ZhZxKhAilZk"}
+    ],
+    "image": "covers/koinu.jpg"
+  },
+  {
+    "id": "minuet-in-g-maj",
+    "title": "미뉴에트 G장조",
+    "year": "1847",
+    "artist": [],
+    "songwriters": ["Christian Petzold"],
+    "language": [],
+    "countries": ["DE"],
+    "tags": ["클래식","바로크","피아노"],
+    "memo": "흔히 바흐의 미뉴에트로 잘못 알려진 곡.",
+    "youtube": [
+      {"title": "Randall Faber", "url": "https://www.youtube.com/watch?v=CbN7KezIuWo"},
+      {"title": "하프시코드 연주 (SF Christo)", "url": "https://www.youtube.com/watch?v=2TobXjDXF0s"}
+    ],
+    "image": "covers/minuet.jpg"
+  },
+  {
+    "id": "ameno",
+    "title": "Ameno",
+    "year": "1996",
+    "artist": ["Era"],
+    "songwriters": ["Eric Lévi","Guy Protheroe"],
+    "language": ["인공어"],
+    "countries": ["FR"],
+    "tags": ["뉴에이지","일렉트로닉"],
+    "memo": "라틴어와 비슷하게 들리도록 쓴 가사.",
+    "youtube": [
+      {"title": "MV", "url": "https://www.youtube.com/watch?v=6xUnSVTh8fI"}
+    ],
+    "image": "covers/ameno.jpg"
+  },
+  {
+    "id": "conquest-of-paradise",
+    "title": "Conquest of Paradise",
+    "year": "1992",
+    "artist": ["Vangelis"],
+    "songwriters": ["Vangelis","Guy Protheroe"],
+    "language": ["인공어"],
+    "countries": ["GR"],
+    "tags": ["영화음악","클래식"],
+    "memo": "영화 <1492 콜럼버스> 사운드트랙, 유사 라틴어로 쓰인 곡.",
+    "youtube": [
+      {"title": "영상", "url": "https://youtu.be/WYeDsa4Tw0c?si=ovhFBeRXXWtrboP9"}
+    ],
+    "image": "covers/vangelis-1492.jpg"
   }
 ]

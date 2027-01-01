@@ -239,18 +239,45 @@
 
   <!--
     홈 (사이트 제목을 누르면 나옵니다. 자유롭게 직접 수정하세요!)
-    - 왼쪽 칸: 곡 수 뱃지(#home-stat-badge, script.js가 자동으로 채움)와 소개 문단(.home-intro)
+    - 맨 위 배너(.home-banner): 문구는 .home-kicker / .home-headline / .home-subline을 고치세요.
+      수치(#home-stats)·추천 곡(#home-pick)·많이 쓰인 태그(#home-tag-cloud)는 script.js가 자동으로 채웁니다.
+    - 왼쪽 칸: 소개 문단(.home-intro)
     - 오른쪽 칸: 곡 등록 기준. 규칙 카드(.home-rule)는 통째로 복사해서 추가/삭제해도 되고,
       아이콘(span.home-rule-icon)만 다른 이모지로 바꿔도 됩니다.
   -->
   <div id="home-view">
+
+    <!-- 홈 상단 배너: 제목·수치·바로가기 -->
+    <section class="home-banner" aria-label="세소찾 더보기 소개">
+      <span class="home-glow home-glow-a" aria-hidden="true"></span>
+      <span class="home-glow home-glow-b" aria-hidden="true"></span>
+      <span class="home-glow home-glow-c" aria-hidden="true"></span>
+
+      <p class="home-kicker">세계의 소리를 찾아서</p>
+      <h2 class="home-headline">낯선 언어로 <em>노래</em>하는 세상</h2>
+      <p class="home-subline">지도에서 나라를 고르거나, 태그로 취향을 따라가 보세요.</p>
+
+      <div class="home-stats" id="home-stats" aria-live="polite"></div>
+
+      <div class="home-cta">
+        <button type="button" class="home-cta-button is-primary" id="home-cta-random">🎲 랜덤 곡</button>
+        <button type="button" class="home-cta-button" id="home-cta-map">🗺️ 지도로 찾기</button>
+        <button type="button" class="home-cta-button" id="home-cta-tags">🏷️ 태그로 찾기</button>
+      </div>
+    </section>
+
+    <!-- 오늘의 곡 + 많이 쓰인 태그 -->
+    <div class="home-feature-row">
+      <section class="home-pick" id="home-pick" aria-label="추천 곡"></section>
+      <section class="home-popular" aria-label="많이 쓰인 태그">
+        <h3 class="home-section-heading">많이 쓰인 태그</h3>
+        <div class="home-tag-cloud" id="home-tag-cloud"></div>
+      </section>
+    </div>
+
     <div class="home-content">
 
       <div class="home-main">
-
-        <div class="home-hero">
-          <p class="home-stat-badge" id="home-stat-badge"></p>
-        </div>
 
         <p class="home-intro">
           세계의 소리를 찾아서, 일명 <strong>세소찾</strong> 프로젝트는 다양한 외국어 곡들을 모으기 위해 2023년 5월 시작되었습니다. 기존에는 블로그 글을 통해서 한 곡씩 소개하였으나, 더 많은 곡을 다루고자 2026년 6월, <strong>세소찾 더보기</strong> 사이트가 만들어졌습니다.

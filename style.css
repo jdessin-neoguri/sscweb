@@ -1429,27 +1429,6 @@ button.tag:focus-visible,
     }
 }
 
-.home-hero {
-    text-align: center;
-    margin-bottom: var(--space-6);
-}
-
-.home-stat-badge {
-    display: inline-block;
-
-    margin: 0;
-    padding:
-        var(--space-1)
-        var(--space-4);
-
-    background: var(--accent-soft);
-    border-radius: 999px;
-
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--accent);
-}
-
 .home-intro {
     margin: 0;
     padding:
@@ -1837,22 +1816,6 @@ button.tag:focus-visible,
    홈 (사이트 제목을 누르면 나옴)
 ======================================== */
 
-.home-hero {
-    padding: var(--space-5) var(--space-4);
-
-    background: linear-gradient(
-        120deg,
-        color-mix(in srgb, var(--c1) 22%, var(--surface)),
-        color-mix(in srgb, var(--c5) 22%, var(--surface))
-    );
-    border-radius: 18px;
-}
-
-.home-stat-badge {
-    background: var(--surface);
-    color: var(--accent);
-}
-
 .home-intro {
     border-left-color: var(--c1);
 }
@@ -2126,5 +2089,408 @@ button.tag:focus-visible,
 
     .view-tab-count {
         margin-left: 3px;
+    }
+}
+
+/* ========================================
+   홈 배너 · 추천 곡 · 많이 쓰인 태그
+   (그림자 없이, 그라데이션과 빛 번짐으로 화려하게)
+======================================== */
+
+.home-banner {
+    /* 라이트: 따뜻한 노을 톤 */
+    --banner-bg: linear-gradient(125deg, #7d4510 0%, #b4572f 48%, #c4623f 72%, #9c4f62 100%);
+    --banner-ink: #fff4e4;
+    --banner-ink-soft: rgba(255, 244, 228, 0.82);
+    --banner-glass: rgba(255, 244, 228, 0.14);
+    --banner-glass-line: rgba(255, 244, 228, 0.3);
+    --glow-a: #EDBD95;
+    --glow-b: #e9a45c;
+    --glow-c: #D1801E;
+    --em-from: #fff1c9;
+    --em-to: #ffd9a8;
+}
+
+:root[data-theme="dark"] .home-banner {
+    --banner-bg: linear-gradient(125deg, #2a1b5e 0%, #6b2a8f 45%, #c23a7a 80%, #e0678a 100%);
+    --banner-ink: #fff0f7;
+    --banner-ink-soft: rgba(255, 240, 247, 0.82);
+    --glow-a: #4fc3f7;
+    --glow-b: #ff9966;
+    --glow-c: #ff5d8f;
+    --em-from: #7fd6ff;
+    --em-to: #ffb38a;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .home-banner {
+        --banner-bg: linear-gradient(125deg, #2a1b5e 0%, #6b2a8f 45%, #c23a7a 80%, #e0678a 100%);
+        --banner-ink: #fff0f7;
+        --banner-ink-soft: rgba(255, 240, 247, 0.82);
+        --glow-a: #4fc3f7;
+        --glow-b: #ff9966;
+        --glow-c: #ff5d8f;
+        --em-from: #7fd6ff;
+        --em-to: #ffb38a;
+    }
+}
+
+.home-banner {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    margin-bottom: var(--space-5);
+    padding: var(--space-8) var(--space-6) var(--space-7);
+
+    background: var(--banner-bg);
+    color: var(--banner-ink);
+    border-radius: 24px;
+    text-align: center;
+}
+
+/* 배경에서 천천히 떠다니는 빛 번짐 */
+.home-glow {
+    position: absolute;
+    z-index: -1;
+
+    border-radius: 50%;
+    filter: blur(48px);
+    opacity: 0.55;
+    pointer-events: none;
+
+    animation: home-glow-drift 16s ease-in-out infinite alternate;
+}
+
+.home-glow-a { width: 340px; height: 340px; left: -90px;  top: -120px;   background: var(--glow-a); }
+.home-glow-b { width: 300px; height: 300px; right: -70px; top: 10%;      background: var(--glow-b); animation-duration: 20s; animation-delay: -6s; }
+.home-glow-c { width: 260px; height: 260px; left: 38%;    bottom: -150px; background: var(--glow-c); animation-duration: 24s; animation-delay: -12s; }
+
+@keyframes home-glow-drift {
+    from { transform: translate(0, 0) scale(1); }
+    to   { transform: translate(40px, 24px) scale(1.18); }
+}
+
+.home-kicker {
+    margin: 0 0 var(--space-2);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--banner-ink-soft);
+}
+
+.home-headline {
+    margin: 0;
+    font-family: "Gowun Batang", serif;
+    font-size: clamp(1.9rem, 5vw, 3rem);
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--banner-ink);
+}
+
+.home-headline em {
+    font-style: normal;
+    background: linear-gradient(100deg, var(--em-from), var(--em-to));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.home-subline {
+    margin: var(--space-3) 0 var(--space-6);
+    font-size: 1.02rem;
+    color: var(--banner-ink-soft);
+}
+
+.home-stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+
+    margin-bottom: var(--space-6);
+}
+
+.home-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-width: 112px;
+    padding: var(--space-3) var(--space-5);
+
+    background: var(--banner-glass);
+    border: 1px solid var(--banner-glass-line);
+    border-radius: 16px;
+    backdrop-filter: blur(6px);
+}
+
+.home-stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+}
+
+.home-stat-label {
+    font-size: 0.82rem;
+    color: var(--banner-ink-soft);
+}
+
+.home-cta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+}
+
+.home-cta-button {
+    appearance: none;
+    cursor: pointer;
+
+    padding: var(--space-2) var(--space-5);
+
+    background: transparent;
+    color: var(--banner-ink);
+    border: 1px solid var(--banner-glass-line);
+    border-radius: 999px;
+
+    font: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    transition: background 0.15s, transform 0.15s;
+}
+
+.home-cta-button:hover {
+    background: var(--banner-glass);
+    transform: translateY(-2px);
+}
+
+.home-cta-button.is-primary {
+    background: var(--banner-ink);
+    color: #5a2f10;
+    border-color: transparent;
+}
+
+:root[data-theme="dark"] .home-cta-button.is-primary {
+    color: #6b1d4a;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .home-cta-button.is-primary {
+        color: #6b1d4a;
+    }
+}
+
+.home-cta-button.is-primary:hover {
+    background: #fff;
+}
+
+.home-cta-button:focus-visible,
+.home-pick-card:focus-visible,
+.home-pick-shuffle:focus-visible,
+.home-tag-chip:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
+/* ---------- 추천 곡 + 태그 ---------- */
+
+.home-feature-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--space-5);
+
+    margin-bottom: var(--space-5);
+}
+
+.home-pick,
+.home-popular {
+    padding: var(--space-5);
+
+    background: var(--surface);
+    border-radius: 18px;
+}
+
+.home-section-heading {
+    margin: 0;
+    font-size: 1.05rem;
+    color: var(--heading);
+}
+
+.home-pick-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+
+    margin-bottom: var(--space-4);
+}
+
+.home-pick-shuffle {
+    appearance: none;
+    cursor: pointer;
+
+    padding: var(--space-1) var(--space-3);
+
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: none;
+    border-radius: 999px;
+
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.home-pick-card {
+    appearance: none;
+    cursor: pointer;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+
+    padding: var(--space-3);
+
+    background: color-mix(in srgb, var(--c1) 12%, var(--surface));
+    border: none;
+    border-left: 5px solid var(--c1);
+    border-radius: 14px;
+
+    font: inherit;
+    color: inherit;
+    text-align: left;
+}
+
+.home-pick-card:hover {
+    background: color-mix(in srgb, var(--c1) 20%, var(--surface));
+}
+
+.home-pick-art {
+    width: 96px;
+    height: 96px;
+    border-radius: 12px;
+}
+
+.home-pick-art.no-artwork::before {
+    font-size: 2.2rem;
+}
+
+.home-pick-text {
+    min-width: 0;
+}
+
+.home-pick-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--heading);
+    overflow-wrap: anywhere;
+}
+
+.home-pick-artist {
+    margin-top: 2px;
+    color: var(--ink-2);
+}
+
+.home-pick-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+
+    margin-top: var(--space-2);
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.home-pick-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-2);
+    margin-top: var(--space-2);
+}
+
+.home-pick-tag {
+    font-size: 0.78rem;
+    color: var(--muted);
+}
+
+.home-popular .home-section-heading {
+    margin-bottom: var(--space-4);
+}
+
+.home-tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.home-tag-chip {
+    appearance: none;
+    cursor: pointer;
+
+    padding: var(--space-1) var(--space-3);
+
+    color: var(--ink);
+    border: none;
+    border-radius: 999px;
+
+    font: inherit;
+    font-size: 0.9rem;
+
+    transition: transform 0.15s;
+}
+
+.home-tag-chip:hover {
+    transform: translateY(-2px);
+}
+
+.home-tag-count {
+    margin-left: 2px;
+    font-size: 0.78rem;
+    opacity: 0.7;
+}
+
+.home-tag-chip:nth-child(6n+1) { background: color-mix(in srgb, var(--c1) 24%, var(--surface)); }
+.home-tag-chip:nth-child(6n+2) { background: color-mix(in srgb, var(--c2) 30%, var(--surface)); }
+.home-tag-chip:nth-child(6n+3) { background: color-mix(in srgb, var(--c3) 22%, var(--surface)); }
+.home-tag-chip:nth-child(6n+4) { background: color-mix(in srgb, var(--c4) 26%, var(--surface)); }
+.home-tag-chip:nth-child(6n+5) { background: color-mix(in srgb, var(--c5) 26%, var(--surface)); }
+.home-tag-chip:nth-child(6n+6) { background: color-mix(in srgb, var(--c6) 22%, var(--surface)); }
+
+@media (max-width: 750px) {
+    .home-banner {
+        padding: var(--space-6) var(--space-4) var(--space-6);
+        border-radius: 20px;
+    }
+
+    .home-stat {
+        min-width: 0;
+        flex: 1 1 40%;
+        padding: var(--space-2) var(--space-3);
+    }
+
+    .home-stat-number {
+        font-size: 1.6rem;
+    }
+
+    .home-feature-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-4);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-glow {
+        animation: none;
+    }
+
+    .home-cta-button:hover,
+    .home-tag-chip:hover {
+        transform: none;
     }
 }

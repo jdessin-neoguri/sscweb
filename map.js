@@ -24,6 +24,16 @@ const worldFeaturesByNumericId = new Map();
 // 실제 데이터 기준 17.09(IL)와 26.28(TW) 사이에 자연스러운 간격이 있어 20으로 설정)
 const SMALL_COUNTRY_AREA_THRESHOLD = 20;
 
+// 지도 도형(feature)을 ALPHA2_TO_NUMERIC의 숫자 키에 연결.
+// world-atlas의 코소보 도형은 id가 없으므로 이름으로 찾아 "XK"의 키를 돌려줌.
+function getFeatureKey(feature) {
+  if (feature.id !== undefined && feature.id !== null) return feature.id;
+  if (feature.properties && feature.properties.name === "Kosovo") {
+    return ALPHA2_TO_NUMERIC.XK;
+  }
+  return undefined;
+}
+
 function buildNumericToAlpha2() {
   const map = new Map();
   Object.entries(ALPHA2_TO_NUMERIC).forEach(([alpha2, numeric]) => {
@@ -106,9 +116,10 @@ async function initMap() {
   ).features;
 
   worldFeatures.forEach(feature => {
-    const list = worldFeaturesByNumericId.get(feature.id) || [];
+    const key = getFeatureKey(feature);
+    const list = worldFeaturesByNumericId.get(key) || [];
     list.push(feature);
-    worldFeaturesByNumericId.set(feature.id, list);
+    worldFeaturesByNumericId.set(key, list);
   });
 
   mapProjection = d3.geoNaturalEarth1()
@@ -139,7 +150,7 @@ async function initMap() {
     .data(worldFeatures)
     .join("path")
     .attr("class", feature => {
-      const alpha2 = numericToAlpha2.get(feature.id);
+      const alpha2 = numericToAlpha2.get(getFeatureKey(feature));
       const count = alpha2 ? countryCounts.get(alpha2) : 0;
       const hasSongs = count > 0;
       return [
@@ -147,11 +158,11 @@ async function initMap() {
         hasSongs ? "has-songs" : "",
       ].filter(Boolean).join(" ");
     })
-    .attr("data-code", feature => numericToAlpha2.get(feature.id) || "")
+    .attr("data-code", feature => numericToAlpha2.get(getFeatureKey(feature)) || "")
     .attr("d", mapPathGenerator)
     .append("title")
     .text(feature => {
-      const alpha2 = numericToAlpha2.get(feature.id);
+      const alpha2 = numericToAlpha2.get(getFeatureKey(feature));
       const count = alpha2 ? countryCounts.get(alpha2) : 0;
       if (!alpha2 || !count) return "";
       return `${getCountryName(alpha2)} · ${count}곡`;
@@ -160,7 +171,7 @@ async function initMap() {
   mapInnerGroup.selectAll("path.map-country.has-songs")
     .style("cursor", "pointer")
     .on("click", (event, feature) => {
-      const alpha2 = numericToAlpha2.get(feature.id);
+      const alpha2 = numericToAlpha2.get(getFeatureKey(feature));
       if (alpha2) {
         selectCountry(alpha2);
       }

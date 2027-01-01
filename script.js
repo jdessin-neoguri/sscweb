@@ -432,15 +432,146 @@ function renderArchiveStats() {
   ].filter(Boolean);
 
   renderHomeStats(countries.length);
+  renderHomePick();
+  renderHomeTags();
 }
 
 function renderHomeStats(countryCount) {
-  const badge = document.getElementById("home-stat-badge");
-  if (!badge) return;
+  const box = document.getElementById("home-stats");
+  if (!box) return;
 
-  badge.textContent =
-    `현재 ${songs.length}곡 · ${countryCount}개 국가·지역 수집 중`;
+  const languageCount = new Set(songs.flatMap(song => song.language || [])).size;
+  const artistCount = new Set(songs.flatMap(song => song.artist || [])).size;
+
+  const items = [
+    [songs.length, "곡"],
+    [countryCount, "국가·지역"],
+    [languageCount, "언어"],
+    [artistCount, "아티스트"],
+  ];
+
+  box.innerHTML = items.map(([value, label]) => `
+    <div class="home-stat">
+      <span class="home-stat-number" data-target="${value}">${value}</span>
+      <span class="home-stat-label">${label}</span>
+    </div>
+  `).join("");
+
+  // 숫자가 0에서 올라가는 효과 (움직임 줄이기 설정이면 생략)
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const started = performance.now();
+  const duration = 900;
+
+  box.querySelectorAll(".home-stat-number").forEach(el => {
+    el.textContent = "0";
+  });
+
+  function tick(now) {
+    const t = Math.min(1, (now - started) / duration);
+    const eased = 1 - Math.pow(1 - t, 3);
+    box.querySelectorAll(".home-stat-number").forEach(el => {
+      el.textContent = Math.round(Number(el.dataset.target) * eased);
+    });
+    if (t < 1) requestAnimationFrame(tick);
+  }
+
+  requestAnimationFrame(tick);
 }
+
+// ----- 홈: 추천 곡 카드 -----
+
+let homePickSong = null;
+
+function renderHomePick() {
+  const box = document.getElementById("home-pick");
+  if (!box || songs.length === 0) return;
+
+  // 직전에 보여 준 곡은 피해서 뽑음
+  let song;
+  do {
+    song = songs[Math.floor(Math.random() * songs.length)];
+  } while (songs.length > 1 && song === homePickSong);
+  homePickSong = song;
+
+  const performer = song.artist?.length
+    ? song.artist.join(", ")
+    : (song.songwriters || []).join(", ");
+
+  const flags = song.countries
+    .slice(0, 3)
+    .map(code => countryFlagHTML(code))
+    .join(" ");
+
+  const meta = [song.year, (song.language || []).join(", ")]
+    .filter(Boolean)
+    .join(" · ");
+
+  const tags = (song.tags || []).slice(0, 4)
+    .map(tag => `<span class="home-pick-tag">#${escapeHTML(tag)}</span>`)
+    .join("");
+
+  box.innerHTML = `
+    <div class="home-pick-head">
+      <h3 class="home-section-heading">🎧 이런 곡은 어때요?</h3>
+      <button type="button" class="home-pick-shuffle" id="home-pick-shuffle">다른 곡 ↻</button>
+    </div>
+    <button type="button" class="home-pick-card" id="home-pick-card">
+      <div class="song-artwork home-pick-art placeholder" aria-hidden="true"></div>
+      <div class="home-pick-text">
+        <div class="home-pick-title">${escapeHTML(song.title)}</div>
+        <div class="home-pick-artist">${escapeHTML(performer)}</div>
+        <div class="home-pick-meta">${flags} <span>${escapeHTML(meta)}</span></div>
+        <div class="home-pick-tags">${tags}</div>
+      </div>
+    </button>
+  `;
+
+  if (typeof loadArtworkInto === "function") {
+    loadArtworkInto(box.querySelector(".home-pick-art"), song);
+  }
+
+  document.getElementById("home-pick-card")
+    .addEventListener("click", () => showSingleSongDetail(song));
+  document.getElementById("home-pick-shuffle")
+    .addEventListener("click", renderHomePick);
+}
+
+// ----- 홈: 많이 쓰인 태그 -----
+
+function renderHomeTags() {
+  const cloud = document.getElementById("home-tag-cloud");
+  if (!cloud) return;
+
+  const counts = new Map();
+  songs.forEach(song => (song.tags || []).forEach(tag => {
+    counts.set(tag, (counts.get(tag) || 0) + 1);
+  }));
+
+  const top = [...counts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ko"))
+    .slice(0, 14);
+
+  cloud.innerHTML = "";
+
+  top.forEach(([tag, count]) => {
+    const chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "home-tag-chip";
+    chip.innerHTML = `${escapeHTML(tag)} <span class="home-tag-count">${count}</span>`;
+    chip.addEventListener("click", () => selectTag(tag));
+    cloud.appendChild(chip);
+  });
+}
+
+// ----- 홈: 바로가기 버튼 (기존 탭/랜덤 버튼을 그대로 눌러 줌) -----
+
+document.getElementById("home-cta-random")
+  ?.addEventListener("click", () => randomDiceButton.click());
+document.getElementById("home-cta-map")
+  ?.addEventListener("click", () => document.querySelector('.view-tab[data-mode="map"]')?.click());
+document.getElementById("home-cta-tags")
+  ?.addEventListener("click", () => document.querySelector('.view-tab[data-mode="tags"]')?.click());
 
 function renderDecorativeFlags() {
 
@@ -1342,6 +1473,92 @@ function getSearchableText(song) {
   return text;
 }
 
+// -------------------------------------
+// 검색 관련도 점수
+// 검색어마다 "가장 잘 맞은 필드"의 점수를 받고, 검색어 점수를 모두 더함.
+// 제목 > 아티스트 > 태그·국가·언어·연도 > 작곡/작사자 > 설명 순으로 무겁게 침.
+// 같은 점수끼리는 원래 순서(sscdbg.json 순서)를 유지함.
+// -------------------------------------
+
+const relevanceFieldsCache = new WeakMap();
+
+function getRelevanceFields(song) {
+  let fields = relevanceFieldsCache.get(song);
+
+  if (fields === undefined) {
+    const norm = list => list
+      .filter(value => value !== undefined && value !== null && value !== "")
+      .map(value => normalizeSearchText(String(value).trim()));
+
+    fields = {
+      title: norm([song.title])[0] || "",
+      artists: norm(song.artist),
+      writers: norm(song.songwriters),
+      tags: norm(song.tags || []),
+      places: norm([...song.countries.map(getCountryName), ...song.language]),
+      year: norm([song.year])[0] || "",
+      memo: norm([song.memo])[0] || "",
+    };
+
+    relevanceFieldsCache.set(song, fields);
+  }
+
+  return fields;
+}
+
+// value 안에서 term이 어떻게 나타나는지: 완전 일치 > 시작 > 단어 시작 > 포함 > 없음
+// 반환: 3(일치) / 2(시작) / 1.5(단어 시작) / 1(포함) / 0(없음)
+function matchStrength(value, term) {
+  if (!value || !value.includes(term)) return 0;
+  if (value === term) return 3;
+  if (value.startsWith(term)) return 2;
+  if (value.split(/[\s\-_/(),.·'"]+/).some(word => word.startsWith(term))) return 1.5;
+  return 1;
+}
+
+function bestStrength(values, term) {
+  let best = 0;
+  for (const value of values) {
+    const strength = matchStrength(value, term);
+    if (strength > best) best = strength;
+  }
+  return best;
+}
+
+function relevanceScore(song, terms) {
+  const f = getRelevanceFields(song);
+  let total = 0;
+
+  terms.forEach(term => {
+    total += Math.max(
+      matchStrength(f.title, term) * 34,      // 제목: 최대 102
+      bestStrength(f.artists, term) * 26,     // 아티스트: 최대 78
+      bestStrength(f.tags, term) * 15,        // 태그: 최대 45
+      bestStrength(f.places, term) * 13,      // 국가·언어: 최대 39
+      matchStrength(f.year, term) * 10,       // 연도: 최대 30
+      bestStrength(f.writers, term) * 10,     // 작곡/작사: 최대 30
+      f.memo.includes(term) ? 5 : 0           // 설명: 5
+    );
+  });
+
+  // 띄어쓴 검색어 전체가 제목/아티스트에 그대로 들어 있으면 가산점 (예: "hey jude")
+  if (terms.length > 1) {
+    const phrase = terms.join(" ");
+    if (f.title.includes(phrase)) total += 40;
+    else if (f.artists.some(name => name.includes(phrase))) total += 30;
+  }
+
+  return total;
+}
+
+function sortByRelevance(songArray, terms) {
+  // 배열 sort는 안정 정렬이라 같은 점수는 원래 순서가 유지됨
+  return songArray
+    .map(song => ({ song, score: relevanceScore(song, terms) }))
+    .sort((a, b) => b.score - a.score)
+    .map(entry => entry.song);
+}
+
 function applyFilters() {
 
   // 검색은 항상 새 목록으로 이동하는 것이므로 상세 화면용 복귀 상태는 초기화
@@ -1360,7 +1577,7 @@ function applyFilters() {
     return;
   }
 
-  const filteredSongs = songs.filter(song => {
+  let filteredSongs = songs.filter(song => {
 
     // 국가를 골랐으면 그 국가 안에서만
     if (
@@ -1396,6 +1613,11 @@ function applyFilters() {
     return true;
   });
 
+  // 검색어가 있으면 관련도 높은 곡부터
+  if (hasFilter) {
+    filteredSongs = sortByRelevance(filteredSongs, terms);
+  }
+
   showSongsUI();
 
   // 제목
@@ -1419,7 +1641,7 @@ function applyFilters() {
     renderArtistInfo(entry);
   } else {
     countryTitle.textContent =
-      `검색 결과 (${filteredSongs.length}곡)`;
+      `검색 결과 (${filteredSongs.length}곡 · 관련도순)`;
   }
 
   renderSongs(filteredSongs, {
